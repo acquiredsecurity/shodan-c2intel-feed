@@ -1,0 +1,5895 @@
+{
+  "generated_at": "2026-11-27T20:42:39.356122Z",
+  "run_type": "incremental",
+  "new_indicators_count": 207,
+  "indicators": [
+    {
+      "ip": "43.139.173.26",
+      "port": 50050,
+      "product": "Cobalt Strike C2",
+      "tags": [
+        "c2",
+        "self-signed"
+      ],
+      "org": "Tencent Cloud Computing (Beijing) Co., Ltd",
+      "asn": "AS45090",
+      "isp": "Shenzhen Tencent Computer Systems Company Limited",
+      "country": "CN",
+      "city": "Guangzhou",
+      "last_seen": "2026-11-27T20:41:53.262471",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "051",
+      "ssl_issuer": "Chrome",
+      "ssl_fingerprint": "689321f1b2d8766bd8938b9a888a2e85fdb2138eac20cedaf00a74b9fc1efd17",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Cobalt Strike\"",
+      "collected_at": "2026-11-27T20:42:40.101495Z"
+    },
+    {
+      "ip": "222.255.215.127",
+      "port": 50050,
+      "product": "Cobalt Strike C2",
+      "tags": [
+        "c2",
+        "self-signed"
+      ],
+      "org": "ip range belong to VDC and was sub assigned for Cable Modem Service",
+      "asn": "AS45899",
+      "isp": "VNPT Corp",
+      "country": "VN",
+      "city": "Thanh H\u00f3a",
+      "last_seen": "2026-11-27T20:37:47.522605",
+      "hostnames": [
+        "static.vnpt.vn"
+      ],
+      "domains": [
+        "vnpt.vn"
+      ],
+      "ssl_cn": "Major Cobalt Strike",
+      "ssl_issuer": "cobaltstrike",
+      "ssl_fingerprint": "4d7a055b35f3834e2fec4625f3a0738a5e206f1e3bb818b4b823799daf551183",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Cobalt Strike\"",
+      "collected_at": "2026-11-27T20:42:40.101518Z"
+    },
+    {
+      "ip": "23.142.132.143",
+      "port": 8443,
+      "product": "Cobalt Strike Beacon",
+      "tags": [
+        "self-signed"
+      ],
+      "org": "ZenWalk",
+      "asn": "AS402628",
+      "isp": "ACUBENET - IDC",
+      "country": "US",
+      "city": "New York City",
+      "last_seen": "2026-11-27T20:20:35.548229",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "sx.gov.cn",
+      "ssl_issuer": "\u7ecd\u5174\u5e02\u4eba\u6c11\u653f\u5e9c",
+      "ssl_fingerprint": "8e5e7a8547b7444747c61dbcfc88305bf554cda0ea124ce25a246e2c4be77717",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": "nginx",
+      "os": null,
+      "query_matched": "product:\"Cobalt Strike\"",
+      "collected_at": "2026-11-27T20:42:40.101525Z"
+    },
+    {
+      "ip": "120.48.16.142",
+      "port": 8443,
+      "product": "Cobalt Strike Beacon",
+      "tags": [],
+      "org": "Beijing Baidu Netcom Science and Technology Co., Ltd.",
+      "asn": "AS38365",
+      "isp": "Baidu - Beijing Baidu Netcom Science and Technology Co., Ltd.",
+      "country": "CN",
+      "city": "Beijing",
+      "last_seen": "2026-11-27T19:38:07.431742",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Cobalt Strike\"",
+      "collected_at": "2026-11-27T20:42:40.101528Z"
+    },
+    {
+      "ip": "46.19.140.50",
+      "port": 2087,
+      "product": "Cobalt Strike Beacon",
+      "tags": [
+        "eol-product"
+      ],
+      "org": "CLIENT1060",
+      "asn": "AS51852",
+      "isp": "Private Layer INC",
+      "country": "CH",
+      "city": "Lugano",
+      "last_seen": "2026-11-27T17:00:41.904593",
+      "hostnames": [
+        "complianceportals.com",
+        "www.complianceportals.com",
+        "swsw.123thaihost.net"
+      ],
+      "domains": [
+        "complianceportals.com",
+        "123thaihost.net"
+      ],
+      "ssl_cn": "complianceportals.com",
+      "ssl_issuer": "Let's Encrypt",
+      "ssl_fingerprint": "505ee6d1c0702d952cd88cdbea5c64240bcb40d387b7f3127b3e11062ba90847",
+      "jarm": "28d28d28d00028d00042d42d000000e1ea2a807a629b496b664cf07ad7c08d",
+      "http_title": null,
+      "http_server": "nginx/1.24.0 (Ubuntu)",
+      "os": "Ubuntu",
+      "query_matched": "product:\"Cobalt Strike\"",
+      "collected_at": "2026-11-27T20:42:40.101539Z"
+    },
+    {
+      "ip": "151.239.11.18",
+      "port": 9090,
+      "product": "Cobalt Strike Beacon",
+      "tags": [],
+      "org": "Aria Shatel PJSC",
+      "asn": "AS31549",
+      "isp": "Aria Shatel PJSC",
+      "country": "IR",
+      "city": "Shiraz",
+      "last_seen": "2026-11-27T16:45:51.021760",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Cobalt Strike\"",
+      "collected_at": "2026-11-27T20:42:40.101541Z"
+    },
+    {
+      "ip": "8.138.47.86",
+      "port": 80,
+      "product": "Cobalt Strike Beacon",
+      "tags": [
+        "cloud"
+      ],
+      "org": "Aliyun Computing Co.LTD",
+      "asn": "AS37963",
+      "isp": "Hangzhou Alibaba Advertising Co.,Ltd.",
+      "country": "CN",
+      "city": "Guangzhou",
+      "last_seen": "2026-11-27T16:25:11.635090",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Cobalt Strike\"",
+      "collected_at": "2026-11-27T20:42:40.101542Z"
+    },
+    {
+      "ip": "193.239.86.193",
+      "port": 443,
+      "product": "Cobalt Strike Beacon",
+      "tags": [
+        "self-signed"
+      ],
+      "org": "M247 Ltd HONG KONG",
+      "asn": "AS9009",
+      "isp": "M247 Europe SRL",
+      "country": "HK",
+      "city": "Hong Kong",
+      "last_seen": "2026-11-27T16:12:49.048888",
+      "hostnames": [
+        "midwall.icu"
+      ],
+      "domains": [
+        "midwall.icu"
+      ],
+      "ssl_cn": "baidu.com",
+      "ssl_issuer": "baidu",
+      "ssl_fingerprint": "8613e135850650c9fd488376a9a01f7a4c55b82e87b1210dec81345fd7d0ec8b",
+      "jarm": "07d14d16d21d21d00042d41d00041d47e4e0ae17960b2a5b4fd6107fbb0926",
+      "http_title": null,
+      "http_server": "nginx",
+      "os": null,
+      "query_matched": "product:\"Cobalt Strike\"",
+      "collected_at": "2026-11-27T20:42:40.101546Z"
+    },
+    {
+      "ip": "129.204.47.139",
+      "port": 8080,
+      "product": "Cobalt Strike Beacon",
+      "tags": [
+        "cloud"
+      ],
+      "org": "Tencent Cloud Computing (Beijing) Co., Ltd",
+      "asn": "AS45090",
+      "isp": "Shenzhen Tencent Computer Systems Company Limited",
+      "country": "CN",
+      "city": "Guangzhou",
+      "last_seen": "2026-11-27T20:33:11.791427",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Cobalt Strike\"",
+      "collected_at": "2026-11-27T20:42:40.101555Z"
+    },
+    {
+      "ip": "222.255.215.127",
+      "port": 30005,
+      "product": "Cobalt Strike Beacon",
+      "tags": [
+        "self-signed"
+      ],
+      "org": "ip range belong to VDC and was sub assigned for Cable Modem Service",
+      "asn": "AS45899",
+      "isp": "VNPT Corp",
+      "country": "VN",
+      "city": "Thanh H\u00f3a",
+      "last_seen": "2026-11-27T10:21:32.196810",
+      "hostnames": [
+        "static.vnpt.vn"
+      ],
+      "domains": [
+        "vnpt.vn"
+      ],
+      "ssl_cn": "",
+      "ssl_issuer": "",
+      "ssl_fingerprint": "87f2085c32b6a2cc709b365f55873e207a9caa10bffecf2fd16d3cf9d94d390c",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Cobalt Strike\"",
+      "collected_at": "2026-11-27T20:42:40.101566Z"
+    },
+    {
+      "ip": "1.15.82.253",
+      "port": 8888,
+      "product": "Cobalt Strike Beacon",
+      "tags": [],
+      "org": "Tencent cloud computing (Beijing) Co., Ltd.",
+      "asn": "AS45090",
+      "isp": "Shenzhen Tencent Computer Systems Company Limited",
+      "country": "CN",
+      "city": "Shanghai",
+      "last_seen": "2026-11-27T09:35:34.089062",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Cobalt Strike\"",
+      "collected_at": "2026-11-27T20:42:40.101569Z"
+    },
+    {
+      "ip": "58.87.89.59",
+      "port": 50050,
+      "product": "Cobalt Strike C2",
+      "tags": [
+        "cloud",
+        "c2",
+        "self-signed"
+      ],
+      "org": "Tencent cloud computing (Beijing) Co., Ltd.",
+      "asn": "AS45090",
+      "isp": "Shenzhen Tencent Computer Systems Company Limited",
+      "country": "CN",
+      "city": "Beijing",
+      "last_seen": "2026-11-27T08:14:03.831471",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "Major Cobalt Strike",
+      "ssl_issuer": "cobaltstrike",
+      "ssl_fingerprint": "56a06a233bd30f693de25ef12cc19e8b2c92d3eb97dd969a2578df084c376478",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Cobalt Strike\"",
+      "collected_at": "2026-11-27T20:42:40.101579Z"
+    },
+    {
+      "ip": "202.181.177.81",
+      "port": 50050,
+      "product": "Cobalt Strike C2",
+      "tags": [
+        "c2",
+        "self-signed"
+      ],
+      "org": "Privex Inc.",
+      "asn": "AS210083",
+      "isp": "Privex Inc.",
+      "country": "SE",
+      "city": "Stockholm",
+      "last_seen": "2026-11-27T07:56:54.684817",
+      "hostnames": [
+        "202.181.177.81.static.privex.cc"
+      ],
+      "domains": [
+        "privex.cc"
+      ],
+      "ssl_cn": "Pwn3rs Striked",
+      "ssl_issuer": "Pwn3rs",
+      "ssl_fingerprint": "1ae2c9abcda991b84a198e489c29f881c5f900904b7835d4c3bd6ed6b7b7d080",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Cobalt Strike\"",
+      "collected_at": "2026-11-27T20:42:40.101585Z"
+    },
+    {
+      "ip": "154.201.89.167",
+      "port": 50050,
+      "product": "Cobalt Strike C2",
+      "tags": [
+        "c2",
+        "self-signed"
+      ],
+      "org": "Zenixcloud",
+      "asn": "AS402506",
+      "isp": "Zenixcloud",
+      "country": "US",
+      "city": "Los Angeles",
+      "last_seen": "2026-11-27T07:51:34.045612",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "Pwn3rs Striked",
+      "ssl_issuer": "Pwn3rs",
+      "ssl_fingerprint": "622c694bb39b487ccc061c2498f868a4280bcbe05dd43c2c0f0336821c5fb7f3",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Cobalt Strike\"",
+      "collected_at": "2026-11-27T20:42:40.101592Z"
+    },
+    {
+      "ip": "185.239.86.53",
+      "port": 50050,
+      "product": "Cobalt Strike C2",
+      "tags": [
+        "c2",
+        "self-signed"
+      ],
+      "org": "Sakura network limited",
+      "asn": "AS55933",
+      "isp": "Cloudie Limited",
+      "country": "HK",
+      "city": "Tseung Kwan O",
+      "last_seen": "2026-11-27T07:50:11.489903",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "*.microsoft.com",
+      "ssl_issuer": "Microsoft Corporation",
+      "ssl_fingerprint": "0d7267c42f7fc233ebb681d67579bd4e84128dd338adbec647345acadaa46aa3",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042de5fb3038104f457d92ba02e9311512c2",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Cobalt Strike\"",
+      "collected_at": "2026-11-27T20:42:40.101593Z"
+    },
+    {
+      "ip": "120.46.197.246",
+      "port": 50050,
+      "product": "Cobalt Strike C2",
+      "tags": [
+        "c2",
+        "self-signed"
+      ],
+      "org": "Huawei Public Cloud Service (Huawei Software Technologies Ltd.Co)",
+      "asn": "AS55990",
+      "isp": "Huawei Cloud Service data center",
+      "country": "CN",
+      "city": "Beijing",
+      "last_seen": "2026-11-27T20:39:18.113274",
+      "hostnames": [
+        "ecs-120-46-197-246.compute.hwclouds-dns.com"
+      ],
+      "domains": [
+        "hwclouds-dns.com"
+      ],
+      "ssl_cn": "Major Cobalt Strike",
+      "ssl_issuer": "cobaltstrike",
+      "ssl_fingerprint": "7b49fc589e7e738e3457859d269996ecef83f693570b0ac482c426b1fa04bd73",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Cobalt Strike\"",
+      "collected_at": "2026-11-27T20:42:40.101598Z"
+    },
+    {
+      "ip": "167.86.70.217",
+      "port": 8085,
+      "product": "Cobalt Strike Beacon",
+      "tags": [
+        "self-signed"
+      ],
+      "org": "Contabo GmbH",
+      "asn": "AS51167",
+      "isp": "Contabo GmbH",
+      "country": "DE",
+      "city": "Frankfurt am Main",
+      "last_seen": "2026-11-27T05:06:15.866222",
+      "hostnames": [
+        "vmi3758239.contaboserver.net"
+      ],
+      "domains": [
+        "contaboserver.net"
+      ],
+      "ssl_cn": "",
+      "ssl_issuer": "",
+      "ssl_fingerprint": "87f2085c32b6a2cc709b365f55873e207a9caa10bffecf2fd16d3cf9d94d390c",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Cobalt Strike\"",
+      "collected_at": "2026-11-27T20:42:40.101611Z"
+    },
+    {
+      "ip": "47.92.212.48",
+      "port": 443,
+      "product": "Cobalt Strike Beacon",
+      "tags": [
+        "self-signed"
+      ],
+      "org": "Aliyun Computing Co., LTD",
+      "asn": "AS37963",
+      "isp": "Hangzhou Alibaba Advertising Co.,Ltd.",
+      "country": "CN",
+      "city": "Zhangjiakou",
+      "last_seen": "2026-11-27T01:51:02.042922",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "telemetry.cloudflare-cdn.net",
+      "ssl_issuer": "Cloudflare Inc",
+      "ssl_fingerprint": "213c26cd0cccaef9c7fda15839467fbe4ee7efd9a3b4f0891a071326bbbff8c7",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": "Apache",
+      "os": null,
+      "query_matched": "product:\"Cobalt Strike\"",
+      "collected_at": "2026-11-27T20:42:40.101623Z"
+    },
+    {
+      "ip": "101.200.72.6",
+      "port": 80,
+      "product": "Cobalt Strike Beacon",
+      "tags": [],
+      "org": "Aliyun Computing Co., LTD",
+      "asn": "AS37963",
+      "isp": "Hangzhou Alibaba Advertising Co.,Ltd.",
+      "country": "CN",
+      "city": "Beijing",
+      "last_seen": "2026-11-26T23:55:00.737666",
+      "hostnames": [
+        "mail.dlodlo.com"
+      ],
+      "domains": [
+        "dlodlo.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Cobalt Strike\"",
+      "collected_at": "2026-11-27T20:42:40.101631Z"
+    },
+    {
+      "ip": "46.19.140.50",
+      "port": 2083,
+      "product": "Cobalt Strike Beacon",
+      "tags": [
+        "eol-product"
+      ],
+      "org": "CLIENT1060",
+      "asn": "AS51852",
+      "isp": "Private Layer INC",
+      "country": "CH",
+      "city": "Lugano",
+      "last_seen": "2026-11-26T23:34:26.165372",
+      "hostnames": [
+        "complianceportals.com",
+        "www.complianceportals.com",
+        "swsw.123thaihost.net"
+      ],
+      "domains": [
+        "complianceportals.com",
+        "123thaihost.net"
+      ],
+      "ssl_cn": "complianceportals.com",
+      "ssl_issuer": "Let's Encrypt",
+      "ssl_fingerprint": "505ee6d1c0702d952cd88cdbea5c64240bcb40d387b7f3127b3e11062ba90847",
+      "jarm": "28d28d28d00028d00042d42d000000e1ea2a807a629b496b664cf07ad7c08d",
+      "http_title": null,
+      "http_server": "nginx/1.24.0 (Ubuntu)",
+      "os": "Ubuntu",
+      "query_matched": "product:\"Cobalt Strike\"",
+      "collected_at": "2026-11-27T20:42:40.101634Z"
+    },
+    {
+      "ip": "23.95.220.222",
+      "port": 50050,
+      "product": "Cobalt Strike C2",
+      "tags": [
+        "c2"
+      ],
+      "org": "RackNerd LLC",
+      "asn": "AS36352",
+      "isp": "HostPapa",
+      "country": "US",
+      "city": "Buffalo",
+      "last_seen": "2026-11-26T23:33:23.552700",
+      "hostnames": [
+        "mail.submitnext.com",
+        "mmxx.godday.top"
+      ],
+      "domains": [
+        "submitnext.com",
+        "godday.top"
+      ],
+      "ssl_cn": "mmxx.godday.top",
+      "ssl_issuer": "Let's Encrypt",
+      "ssl_fingerprint": "46ec69b6e3a65e934a046f990f3143df6180cac82b337e934619a5b7121783b4",
+      "jarm": "28d28d28d00028d00042d42d00042de0d120da90d5910c5de2af43b74a6bd8",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Cobalt Strike\"",
+      "collected_at": "2026-11-27T20:42:40.101635Z"
+    },
+    {
+      "ip": "123.57.153.206",
+      "port": 443,
+      "product": "Cobalt Strike Beacon",
+      "tags": [
+        "self-signed"
+      ],
+      "org": "Aliyun Computing Co., LTD",
+      "asn": "AS37963",
+      "isp": "Hangzhou Alibaba Advertising Co.,Ltd.",
+      "country": "CN",
+      "city": "Beijing",
+      "last_seen": "2026-11-26T23:32:05.710972",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "",
+      "ssl_issuer": "",
+      "ssl_fingerprint": "87f2085c32b6a2cc709b365f55873e207a9caa10bffecf2fd16d3cf9d94d390c",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Cobalt Strike\"",
+      "collected_at": "2026-11-27T20:42:40.101638Z"
+    },
+    {
+      "ip": "85.11.167.63",
+      "port": 50050,
+      "product": "Cobalt Strike C2",
+      "tags": [
+        "c2",
+        "self-signed"
+      ],
+      "org": "TechTies Inc.",
+      "asn": "AS197170",
+      "isp": "TechTies Inc.",
+      "country": "BG",
+      "city": "Sofia",
+      "last_seen": "2026-11-26T23:26:51.097106",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "Pwn3rs Striked",
+      "ssl_issuer": "Pwn3rs",
+      "ssl_fingerprint": "14ac28cd39bdb8c47c87a07d03df1d93f4b075a0445b465c216d0709eb58c1d6",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Cobalt Strike\"",
+      "collected_at": "2026-11-27T20:42:40.101650Z"
+    },
+    {
+      "ip": "124.71.5.74",
+      "port": 50050,
+      "product": "Cobalt Strike C2",
+      "tags": [
+        "c2",
+        "self-signed"
+      ],
+      "org": "Huawei Public Cloud Service (Huawei Software Technologies Ltd.Co)",
+      "asn": "AS55990",
+      "isp": "Huawei Cloud Service data center",
+      "country": "CN",
+      "city": "Guangzhou",
+      "last_seen": "2026-11-26T23:26:10.063811",
+      "hostnames": [
+        "ecs-124-71-5-74.compute.hwclouds-dns.com"
+      ],
+      "domains": [
+        "hwclouds-dns.com"
+      ],
+      "ssl_cn": "www.freesoft.org/emailAddress=baccala@freesoft.org",
+      "ssl_issuer": "Brent Baccala",
+      "ssl_fingerprint": "dd46bbb5554b8ba92d2ec2080fd12500001bf0f0adeb72eae1f2492946e2c26d",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Cobalt Strike\"",
+      "collected_at": "2026-11-27T20:42:40.101659Z"
+    },
+    {
+      "ip": "117.72.220.70",
+      "port": 443,
+      "product": "Cobalt Strike Beacon",
+      "tags": [
+        "self-signed"
+      ],
+      "org": "Beijing Jingdong 360 Degree E-commerce Co., Ltd.",
+      "asn": "AS141679",
+      "isp": "China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch",
+      "country": "CN",
+      "city": "Beijing",
+      "last_seen": "2026-11-26T20:07:07.376584",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "bilibili.com",
+      "ssl_issuer": "CCSEC",
+      "ssl_fingerprint": "2cdcbd07c82fe654aa154f71b644c0a007babbbd543ddfc2634d11486264c911",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": "Apache",
+      "os": null,
+      "query_matched": "product:\"Cobalt Strike\"",
+      "collected_at": "2026-11-27T20:42:40.101666Z"
+    },
+    {
+      "ip": "81.71.7.250",
+      "port": 12347,
+      "product": "Cobalt Strike Beacon",
+      "tags": [
+        "cloud",
+        "self-signed"
+      ],
+      "org": "Tencent Cloud Computing (Beijing) Co., Ltd",
+      "asn": "AS45090",
+      "isp": "Shenzhen Tencent Computer Systems Company Limited",
+      "country": "CN",
+      "city": "Guangzhou",
+      "last_seen": "2026-11-26T19:26:11.076388",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "*.360.net",
+      "ssl_issuer": "360.Net Inc",
+      "ssl_fingerprint": "2470dda5ded1dd96e9d2afcf6b94628bfb02f444cca0be1528d1f0d9e394dd87",
+      "jarm": "2ad2ad16d2ad2ad22c42d42d00042de4f6cde49b80ad1e14c340f9e47ccd3a",
+      "http_title": null,
+      "http_server": "Apache",
+      "os": null,
+      "query_matched": "product:\"Cobalt Strike\"",
+      "collected_at": "2026-11-27T20:42:40.101669Z"
+    },
+    {
+      "ip": "51.48.90.159",
+      "port": 8002,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "A100 ROW Inc",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "ES",
+      "city": "Zaragoza",
+      "last_seen": "2026-11-27T20:14:51.955067",
+      "hostnames": [
+        "ec2-51-48-90-159.eu-south-2.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "owncloud",
+      "http_server": "Nucleus/4.3 UPnP/1.0 Virata-EmWeb/R6_2_0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.021941Z"
+    },
+    {
+      "ip": "51.48.90.159",
+      "port": 12352,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "A100 ROW Inc",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "ES",
+      "city": "Zaragoza",
+      "last_seen": "2026-11-27T20:10:32.528472",
+      "hostnames": [
+        "ec2-51-48-90-159.eu-south-2.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "owncloud",
+      "http_server": "Nucleus/4.3 UPnP/1.0 Virata-EmWeb/R6_2_0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.021958Z"
+    },
+    {
+      "ip": "51.48.90.159",
+      "port": 50102,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "A100 ROW Inc",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "ES",
+      "city": "Zaragoza",
+      "last_seen": "2026-11-27T19:52:10.716505",
+      "hostnames": [
+        "ec2-51-48-90-159.eu-south-2.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "owncloud",
+      "http_server": "Nucleus/4.3 UPnP/1.0 Virata-EmWeb/R6_2_0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.021963Z"
+    },
+    {
+      "ip": "51.48.90.159",
+      "port": 12252,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "A100 ROW Inc",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "ES",
+      "city": "Zaragoza",
+      "last_seen": "2026-11-27T19:48:48.379404",
+      "hostnames": [
+        "ec2-51-48-90-159.eu-south-2.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "owncloud",
+      "http_server": "Nucleus/4.3 UPnP/1.0 Virata-EmWeb/R6_2_0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.021966Z"
+    },
+    {
+      "ip": "16.26.160.144",
+      "port": 4444,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "Amazon Data Services Australia",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "AU",
+      "city": "Melbourne",
+      "last_seen": "2026-11-27T17:20:38.284946",
+      "hostnames": [
+        "ec2-16-26-160-144.ap-southeast-4.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": "127.0.0.1",
+      "ssl_issuer": "iniLINE Co., Ltd.",
+      "ssl_fingerprint": "edc613fa7baa6290f7425d5deb69bf7195712d8e50a1b9fe13881e6c5f5aa213",
+      "jarm": "10d10d00000000000042d42d000000c7961d396cf3eb533f67d130d38a21a0",
+      "http_title": "::: Login :::",
+      "http_server": "Oracle-Application-Server-10g/10.1.2.2.0 Oracle-HTTP-Server (Unix) mod_plsql/10.1.2.2.0 mod_ossl/10.1.2.0.0 mod_perl/1.29 OracleAS-Web-Cache-10g/10.1.2.0.2 (N;ecid=89116016562,0)",
+      "os": "Windows",
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.021971Z"
+    },
+    {
+      "ip": "51.48.90.159",
+      "port": 8852,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "A100 ROW Inc",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "ES",
+      "city": "Zaragoza",
+      "last_seen": "2026-11-27T16:11:13.017197",
+      "hostnames": [
+        "ec2-51-48-90-159.eu-south-2.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "owncloud",
+      "http_server": "Nucleus/4.3 UPnP/1.0 Virata-EmWeb/R6_2_0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.021981Z"
+    },
+    {
+      "ip": "51.48.90.159",
+      "port": 4502,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "A100 ROW Inc",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "ES",
+      "city": "Zaragoza",
+      "last_seen": "2026-11-27T15:32:37.634334",
+      "hostnames": [
+        "ec2-51-48-90-159.eu-south-2.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "owncloud",
+      "http_server": "Nucleus/4.3 UPnP/1.0 Virata-EmWeb/R6_2_0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.021992Z"
+    },
+    {
+      "ip": "51.48.90.159",
+      "port": 30002,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "A100 ROW Inc",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "ES",
+      "city": "Zaragoza",
+      "last_seen": "2026-11-27T14:55:01.061775",
+      "hostnames": [
+        "ec2-51-48-90-159.eu-south-2.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "owncloud",
+      "http_server": "Nucleus/4.3 UPnP/1.0 Virata-EmWeb/R6_2_0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022004Z"
+    },
+    {
+      "ip": "51.48.90.159",
+      "port": 8802,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "A100 ROW Inc",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "ES",
+      "city": "Zaragoza",
+      "last_seen": "2026-11-27T14:49:10.354772",
+      "hostnames": [
+        "ec2-51-48-90-159.eu-south-2.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "owncloud",
+      "http_server": "Nucleus/4.3 UPnP/1.0 Virata-EmWeb/R6_2_0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022015Z"
+    },
+    {
+      "ip": "95.40.18.184",
+      "port": 6002,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2",
+        "eol-product"
+      ],
+      "org": "Amazon Data Services Hong Kong",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "HK",
+      "city": "Hong Kong",
+      "last_seen": "2026-11-27T14:03:49.263408",
+      "hostnames": [
+        "ec2-95-40-18-184.ap-east-1.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "gradio",
+      "http_server": "TornadoServer/4.0.2",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022037Z"
+    },
+    {
+      "ip": "51.48.90.159",
+      "port": 9002,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "A100 ROW Inc",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "ES",
+      "city": "Zaragoza",
+      "last_seen": "2026-11-27T14:02:57.892144",
+      "hostnames": [
+        "ec2-51-48-90-159.eu-south-2.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": "K8S-fa93ddb8",
+      "ssl_issuer": "Google Trust Services",
+      "ssl_fingerprint": "e55d347872a96cc493991b5f62733a2099d9d0824686cea6afa84a2ca7178c7f",
+      "jarm": "25d25d00000000000042d42d00000009f1eb1749b1a3453b336be3e9d73739",
+      "http_title": "owncloud",
+      "http_server": "Nucleus/4.3 UPnP/1.0 Virata-EmWeb/R6_2_0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022064Z"
+    },
+    {
+      "ip": "51.48.90.159",
+      "port": 35002,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "A100 ROW Inc",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "ES",
+      "city": "Zaragoza",
+      "last_seen": "2026-11-27T13:29:24.698127",
+      "hostnames": [
+        "ec2-51-48-90-159.eu-south-2.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "owncloud",
+      "http_server": "Nucleus/4.3 UPnP/1.0 Virata-EmWeb/R6_2_0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022095Z"
+    },
+    {
+      "ip": "51.48.90.159",
+      "port": 49502,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "A100 ROW Inc",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "ES",
+      "city": "Zaragoza",
+      "last_seen": "2026-11-27T13:28:03.425308",
+      "hostnames": [
+        "ec2-51-48-90-159.eu-south-2.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "owncloud",
+      "http_server": "Nucleus/4.3 UPnP/1.0 Virata-EmWeb/R6_2_0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022098Z"
+    },
+    {
+      "ip": "51.48.90.159",
+      "port": 12202,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "A100 ROW Inc",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "ES",
+      "city": "Zaragoza",
+      "last_seen": "2026-11-27T12:10:59.986767",
+      "hostnames": [
+        "ec2-51-48-90-159.eu-south-2.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "owncloud",
+      "http_server": "Nucleus/4.3 UPnP/1.0 Virata-EmWeb/R6_2_0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022102Z"
+    },
+    {
+      "ip": "51.48.90.159",
+      "port": 18802,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "A100 ROW Inc",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "ES",
+      "city": "Zaragoza",
+      "last_seen": "2026-11-27T12:07:39.170621",
+      "hostnames": [
+        "ec2-51-48-90-159.eu-south-2.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "owncloud",
+      "http_server": "Nucleus/4.3 UPnP/1.0 Virata-EmWeb/R6_2_0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022106Z"
+    },
+    {
+      "ip": "51.48.90.159",
+      "port": 4602,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "A100 ROW Inc",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "ES",
+      "city": "Zaragoza",
+      "last_seen": "2026-11-27T11:46:49.930254",
+      "hostnames": [
+        "ec2-51-48-90-159.eu-south-2.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "owncloud",
+      "http_server": "Nucleus/4.3 UPnP/1.0 Virata-EmWeb/R6_2_0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022109Z"
+    },
+    {
+      "ip": "51.48.90.159",
+      "port": 6602,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "A100 ROW Inc",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "ES",
+      "city": "Zaragoza",
+      "last_seen": "2026-11-27T11:16:36.137617",
+      "hostnames": [
+        "ec2-51-48-90-159.eu-south-2.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "owncloud",
+      "http_server": "Nucleus/4.3 UPnP/1.0 Virata-EmWeb/R6_2_0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022112Z"
+    },
+    {
+      "ip": "18.166.69.66",
+      "port": 2444,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "Amazon Technologies Inc.",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "HK",
+      "city": "Hong Kong",
+      "last_seen": "2026-11-27T11:02:45.320293",
+      "hostnames": [
+        "ec2-18-166-69-66.ap-east-1.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "garden",
+      "http_server": "Varnish",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022115Z"
+    },
+    {
+      "ip": "18.166.69.66",
+      "port": 12544,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "Amazon Technologies Inc.",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "HK",
+      "city": "Hong Kong",
+      "last_seen": "2026-11-27T10:59:09.117912",
+      "hostnames": [
+        "ec2-18-166-69-66.ap-east-1.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "garden",
+      "http_server": "Varnish",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022119Z"
+    },
+    {
+      "ip": "18.166.69.66",
+      "port": 4344,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "Amazon Technologies Inc.",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "HK",
+      "city": "Hong Kong",
+      "last_seen": "2026-11-27T10:48:52.856744",
+      "hostnames": [
+        "ec2-18-166-69-66.ap-east-1.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "garden",
+      "http_server": "Varnish",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022123Z"
+    },
+    {
+      "ip": "35.161.244.42",
+      "port": 4431,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "Amazon.com, Inc.",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "US",
+      "city": "Boardman",
+      "last_seen": "2026-11-27T10:40:28.168716",
+      "hostnames": [
+        "ec2-35-161-244-42.us-west-2.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "TeleworkStation",
+      "http_server": "Windows_7-x86-6.1, UPnP/1.0, PMS/1.60.0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022126Z"
+    },
+    {
+      "ip": "51.48.90.159",
+      "port": 49152,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "A100 ROW Inc",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "ES",
+      "city": "Zaragoza",
+      "last_seen": "2026-11-27T10:39:56.929409",
+      "hostnames": [
+        "ec2-51-48-90-159.eu-south-2.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "owncloud",
+      "http_server": "Nucleus/4.3 UPnP/1.0 Virata-EmWeb/R6_2_0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022130Z"
+    },
+    {
+      "ip": "18.166.69.66",
+      "port": 3794,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "Amazon Technologies Inc.",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "HK",
+      "city": "Hong Kong",
+      "last_seen": "2026-11-27T10:28:22.885806",
+      "hostnames": [
+        "ec2-18-166-69-66.ap-east-1.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "garden",
+      "http_server": "Varnish",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022138Z"
+    },
+    {
+      "ip": "18.166.69.66",
+      "port": 31444,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "Amazon Technologies Inc.",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "HK",
+      "city": "Hong Kong",
+      "last_seen": "2026-11-27T10:11:55.170075",
+      "hostnames": [
+        "ec2-18-166-69-66.ap-east-1.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "garden",
+      "http_server": "Varnish",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022141Z"
+    },
+    {
+      "ip": "18.166.69.66",
+      "port": 12294,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "Amazon Technologies Inc.",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "HK",
+      "city": "Hong Kong",
+      "last_seen": "2026-11-27T09:43:01.085570",
+      "hostnames": [
+        "ec2-18-166-69-66.ap-east-1.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "garden",
+      "http_server": "Varnish",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022146Z"
+    },
+    {
+      "ip": "51.48.90.159",
+      "port": 2352,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "A100 ROW Inc",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "ES",
+      "city": "Zaragoza",
+      "last_seen": "2026-11-27T09:00:33.138865",
+      "hostnames": [
+        "ec2-51-48-90-159.eu-south-2.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "owncloud",
+      "http_server": "Nucleus/4.3 UPnP/1.0 Virata-EmWeb/R6_2_0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022150Z"
+    },
+    {
+      "ip": "51.48.90.159",
+      "port": 9902,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "A100 ROW Inc",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "ES",
+      "city": "Zaragoza",
+      "last_seen": "2026-11-27T08:57:23.952025",
+      "hostnames": [
+        "ec2-51-48-90-159.eu-south-2.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "owncloud",
+      "http_server": "Nucleus/4.3 UPnP/1.0 Virata-EmWeb/R6_2_0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022154Z"
+    },
+    {
+      "ip": "51.48.90.159",
+      "port": 902,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "A100 ROW Inc",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "ES",
+      "city": "Zaragoza",
+      "last_seen": "2026-11-27T08:40:19.615554",
+      "hostnames": [
+        "ec2-51-48-90-159.eu-south-2.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "owncloud",
+      "http_server": "Nucleus/4.3 UPnP/1.0 Virata-EmWeb/R6_2_0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022157Z"
+    },
+    {
+      "ip": "51.48.90.159",
+      "port": 12552,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "A100 ROW Inc",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "ES",
+      "city": "Zaragoza",
+      "last_seen": "2026-11-27T08:32:08.726364",
+      "hostnames": [
+        "ec2-51-48-90-159.eu-south-2.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "owncloud",
+      "http_server": "Nucleus/4.3 UPnP/1.0 Virata-EmWeb/R6_2_0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022160Z"
+    },
+    {
+      "ip": "51.48.90.159",
+      "port": 2202,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "A100 ROW Inc",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "ES",
+      "city": "Zaragoza",
+      "last_seen": "2026-11-27T08:02:04.681823",
+      "hostnames": [
+        "ec2-51-48-90-159.eu-south-2.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "owncloud",
+      "http_server": "Nucleus/4.3 UPnP/1.0 Virata-EmWeb/R6_2_0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022163Z"
+    },
+    {
+      "ip": "51.48.90.159",
+      "port": 8402,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "A100 ROW Inc",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "ES",
+      "city": "Zaragoza",
+      "last_seen": "2026-11-27T07:27:10.140019",
+      "hostnames": [
+        "ec2-51-48-90-159.eu-south-2.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "owncloud",
+      "http_server": "Nucleus/4.3 UPnP/1.0 Virata-EmWeb/R6_2_0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022166Z"
+    },
+    {
+      "ip": "51.48.90.159",
+      "port": 15502,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "A100 ROW Inc",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "ES",
+      "city": "Zaragoza",
+      "last_seen": "2026-11-27T07:20:13.736781",
+      "hostnames": [
+        "ec2-51-48-90-159.eu-south-2.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "owncloud",
+      "http_server": "Nucleus/4.3 UPnP/1.0 Virata-EmWeb/R6_2_0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022169Z"
+    },
+    {
+      "ip": "18.166.69.66",
+      "port": 444,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "Amazon Technologies Inc.",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "HK",
+      "city": "Hong Kong",
+      "last_seen": "2026-11-27T06:59:05.496499",
+      "hostnames": [
+        "ec2-18-166-69-66.ap-east-1.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "garden",
+      "http_server": "Varnish",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022173Z"
+    },
+    {
+      "ip": "51.48.90.159",
+      "port": 8152,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "A100 ROW Inc",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "ES",
+      "city": "Zaragoza",
+      "last_seen": "2026-11-27T06:42:19.981937",
+      "hostnames": [
+        "ec2-51-48-90-159.eu-south-2.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "owncloud",
+      "http_server": "Nucleus/4.3 UPnP/1.0 Virata-EmWeb/R6_2_0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022177Z"
+    },
+    {
+      "ip": "51.48.90.159",
+      "port": 20202,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "A100 ROW Inc",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "ES",
+      "city": "Zaragoza",
+      "last_seen": "2026-11-27T06:17:09.403526",
+      "hostnames": [
+        "ec2-51-48-90-159.eu-south-2.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "owncloud",
+      "http_server": "Nucleus/4.3 UPnP/1.0 Virata-EmWeb/R6_2_0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022181Z"
+    },
+    {
+      "ip": "51.48.90.159",
+      "port": 9152,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "A100 ROW Inc",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "ES",
+      "city": "Zaragoza",
+      "last_seen": "2026-11-27T05:20:59.208042",
+      "hostnames": [
+        "ec2-51-48-90-159.eu-south-2.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "owncloud",
+      "http_server": "Nucleus/4.3 UPnP/1.0 Virata-EmWeb/R6_2_0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022184Z"
+    },
+    {
+      "ip": "31.59.174.50",
+      "port": 3790,
+      "product": "Metasploit",
+      "tags": [
+        "c2"
+      ],
+      "org": "Private Customer",
+      "asn": "AS56971",
+      "isp": "AS56971 CGI GLOBAL LIMITED",
+      "country": "DE",
+      "city": "Frankfurt am Main",
+      "last_seen": "2026-11-27T05:10:59.263567",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "localhost",
+      "ssl_issuer": "Rapid7",
+      "ssl_fingerprint": "fe5118f88f73b22ee8382d27f1fb71ff6b12bafaffe15cb4b5139fe36b2e0632",
+      "jarm": "29d29d00029d29d00042d42d00000000f78d2dc0ce6e5bbc5b8149a4872356",
+      "http_title": "Metasploit",
+      "http_server": "nginx",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022190Z"
+    },
+    {
+      "ip": "18.166.69.66",
+      "port": 4444,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "Amazon Technologies Inc.",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "HK",
+      "city": "Hong Kong",
+      "last_seen": "2026-11-27T04:51:59.715439",
+      "hostnames": [
+        "ec2-18-166-69-66.ap-east-1.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": "elasticity-svc.com",
+      "ssl_issuer": "Google Trust Services",
+      "ssl_fingerprint": "45535815aaada3144e9804f543209ce5d9e6e7264b93df6ea5b3904e2ce350d9",
+      "jarm": "06d06d00000000000041d41d000000c7961d396cf3eb533f67d130d38a21a0",
+      "http_title": "garden",
+      "http_server": "Varnish",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022196Z"
+    },
+    {
+      "ip": "18.145.255.102",
+      "port": 12867,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "Amazon Technologies Inc.",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "US",
+      "city": "San Jose",
+      "last_seen": "2026-11-27T04:08:20.023263",
+      "hostnames": [
+        "ec2-18-145-255-102.us-west-1.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "securepoint utm",
+      "http_server": "Virata-EmWeb/R6_2_0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022199Z"
+    },
+    {
+      "ip": "51.48.90.159",
+      "port": 102,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "A100 ROW Inc",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "ES",
+      "city": "Zaragoza",
+      "last_seen": "2026-11-27T04:05:24.613987",
+      "hostnames": [
+        "ec2-51-48-90-159.eu-south-2.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "owncloud",
+      "http_server": "Nucleus/4.3 UPnP/1.0 Virata-EmWeb/R6_2_0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022203Z"
+    },
+    {
+      "ip": "13.50.235.59",
+      "port": 2266,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2",
+        "eol-product"
+      ],
+      "org": "Amazon Data Services Sweden",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "SE",
+      "city": "Stockholm",
+      "last_seen": "2026-11-27T02:24:47.892436",
+      "hostnames": [
+        "ec2-13-50-235-59.eu-north-1.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "SAMSUNG TECHWIN NVR Web Viewer",
+      "http_server": "Apache Coyote/1.0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022207Z"
+    },
+    {
+      "ip": "13.50.235.59",
+      "port": 8166,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2",
+        "eol-product"
+      ],
+      "org": "Amazon Data Services Sweden",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "SE",
+      "city": "Stockholm",
+      "last_seen": "2026-11-27T01:52:28.479386",
+      "hostnames": [
+        "ec2-13-50-235-59.eu-north-1.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "SAMSUNG TECHWIN NVR Web Viewer",
+      "http_server": "Apache Coyote/1.0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022212Z"
+    },
+    {
+      "ip": "13.208.210.141",
+      "port": 4911,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2",
+        "eol-product"
+      ],
+      "org": "Amazon Data Services Osaka",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "JP",
+      "city": "Osaka",
+      "last_seen": "2026-11-27T01:26:45.018731",
+      "hostnames": [
+        "ec2-13-208-210-141.ap-northeast-3.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "Zero Touch Provisioning",
+      "http_server": "Intel(R) Active Management Technology",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022216Z"
+    },
+    {
+      "ip": "13.50.235.59",
+      "port": 3016,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2",
+        "eol-product"
+      ],
+      "org": "Amazon Data Services Sweden",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "SE",
+      "city": "Stockholm",
+      "last_seen": "2026-11-27T00:54:05.470790",
+      "hostnames": [
+        "ec2-13-50-235-59.eu-north-1.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "SAMSUNG TECHWIN NVR Web Viewer",
+      "http_server": "Apache Coyote/1.0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022221Z"
+    },
+    {
+      "ip": "98.82.32.166",
+      "port": 4440,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "Amazon Data Services Northern Virginia",
+      "asn": "AS14618",
+      "isp": "Amazon.com, Inc.",
+      "country": "US",
+      "city": "Ashburn",
+      "last_seen": "2026-11-27T00:52:36.881125",
+      "hostnames": [
+        "ec2-98-82-32-166.compute-1.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "Laravel",
+      "http_server": "IBM_HTTP_Server/2.0.42.2-PK25355 Apache/2.0.47 (Unix) DAV/2",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022225Z"
+    },
+    {
+      "ip": "13.50.235.59",
+      "port": 16066,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2",
+        "eol-product"
+      ],
+      "org": "Amazon Data Services Sweden",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "SE",
+      "city": "Stockholm",
+      "last_seen": "2026-11-27T00:27:55.233679",
+      "hostnames": [
+        "ec2-13-50-235-59.eu-north-1.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "SAMSUNG TECHWIN NVR Web Viewer",
+      "http_server": "Apache Coyote/1.0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022230Z"
+    },
+    {
+      "ip": "13.50.235.59",
+      "port": 12016,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2",
+        "eol-product"
+      ],
+      "org": "Amazon Data Services Sweden",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "SE",
+      "city": "Stockholm",
+      "last_seen": "2026-11-27T00:00:09.995160",
+      "hostnames": [
+        "ec2-13-50-235-59.eu-north-1.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "SAMSUNG TECHWIN NVR Web Viewer",
+      "http_server": "Apache Coyote/1.0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022235Z"
+    },
+    {
+      "ip": "13.50.235.59",
+      "port": 8916,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2",
+        "eol-product"
+      ],
+      "org": "Amazon Data Services Sweden",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "SE",
+      "city": "Stockholm",
+      "last_seen": "2026-11-26T22:32:04.171667",
+      "hostnames": [
+        "ec2-13-50-235-59.eu-north-1.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "SAMSUNG TECHWIN NVR Web Viewer",
+      "http_server": "Apache Coyote/1.0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022241Z"
+    },
+    {
+      "ip": "13.50.235.59",
+      "port": 12166,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2",
+        "eol-product"
+      ],
+      "org": "Amazon Data Services Sweden",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "SE",
+      "city": "Stockholm",
+      "last_seen": "2026-11-26T21:39:57.830364",
+      "hostnames": [
+        "ec2-13-50-235-59.eu-north-1.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "SAMSUNG TECHWIN NVR Web Viewer",
+      "http_server": "Apache Coyote/1.0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022245Z"
+    },
+    {
+      "ip": "18.198.187.157",
+      "port": 12577,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2",
+        "eol-product"
+      ],
+      "org": "Amazon Technologies Inc.",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "DE",
+      "city": "Frankfurt am Main",
+      "last_seen": "2026-11-26T21:34:04.520541",
+      "hostnames": [
+        "ec2-18-198-187-157.eu-central-1.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "Digi AnywhereUSB 2 Plus",
+      "http_server": "cpsrvd/11.102.0.31",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022249Z"
+    },
+    {
+      "ip": "16.51.142.92",
+      "port": 902,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "Amazon Data Services Australia",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "AU",
+      "city": "Melbourne",
+      "last_seen": "2026-11-26T21:22:40.145947",
+      "hostnames": [
+        "ec2-16-51-142-92.ap-southeast-4.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "Ribbon SBC 2000",
+      "http_server": "CUPS/1.7 IPP/2.1",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022252Z"
+    },
+    {
+      "ip": "13.50.235.59",
+      "port": 16016,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2",
+        "eol-product"
+      ],
+      "org": "Amazon Data Services Sweden",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "SE",
+      "city": "Stockholm",
+      "last_seen": "2026-11-26T21:08:59.800665",
+      "hostnames": [
+        "ec2-13-50-235-59.eu-north-1.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "SAMSUNG TECHWIN NVR Web Viewer",
+      "http_server": "Apache Coyote/1.0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022255Z"
+    },
+    {
+      "ip": "13.50.235.59",
+      "port": 8866,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2",
+        "eol-product"
+      ],
+      "org": "Amazon Data Services Sweden",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "SE",
+      "city": "Stockholm",
+      "last_seen": "2026-11-26T21:07:54.518006",
+      "hostnames": [
+        "ec2-13-50-235-59.eu-north-1.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "SAMSUNG TECHWIN NVR Web Viewer",
+      "http_server": "Apache Coyote/1.0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022259Z"
+    },
+    {
+      "ip": "15.152.94.111",
+      "port": 12314,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "Amazon Data Services Osaka",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "JP",
+      "city": "Osaka",
+      "last_seen": "2026-11-26T21:04:29.937119",
+      "hostnames": [
+        "ec2-15-152-94-111.ap-northeast-3.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "SmartNode\u767b\u5f55",
+      "http_server": "Helix Server Version 9.0.4.960 (win32) (RealServer compatible)",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022262Z"
+    },
+    {
+      "ip": "13.50.235.59",
+      "port": 8816,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2",
+        "eol-product"
+      ],
+      "org": "Amazon Data Services Sweden",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "SE",
+      "city": "Stockholm",
+      "last_seen": "2026-11-26T18:59:36.488145",
+      "hostnames": [
+        "ec2-13-50-235-59.eu-north-1.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "SAMSUNG TECHWIN NVR Web Viewer",
+      "http_server": "Apache Coyote/1.0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022264Z"
+    },
+    {
+      "ip": "185.254.59.247",
+      "port": 3790,
+      "product": "Metasploit",
+      "tags": [
+        "c2"
+      ],
+      "org": "Fastrack Technology",
+      "asn": "AS58580",
+      "isp": "Fastrack Technology",
+      "country": "GB",
+      "city": "London",
+      "last_seen": "2026-11-26T18:44:49.017224",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "localhost",
+      "ssl_issuer": "Rapid7",
+      "ssl_fingerprint": "5ae0fd4815dde34d72ef228b73e7e830d93f80ba0be438f158ac40ad95d5d693",
+      "jarm": "2ad2ad0002ad2ad0002ad2ad2ad2ade1a3c0d7ca6ad8388057924be83dfc6a",
+      "http_title": "Metasploit - Setup and Configuration",
+      "http_server": "nginx",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022267Z"
+    },
+    {
+      "ip": "109.176.229.18",
+      "port": 3790,
+      "product": "Metasploit",
+      "tags": [
+        "c2"
+      ],
+      "org": "FREAKHOSTING LTD",
+      "asn": "AS215703",
+      "isp": "FREAKHOSTING LTD",
+      "country": "GB",
+      "city": "Redditch",
+      "last_seen": "2026-11-26T18:40:29.233868",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "localhost",
+      "ssl_issuer": "Rapid7",
+      "ssl_fingerprint": "7638f3a53001065bd1dab263f4994cb62bbabedb5ff89eb7b246a702fe5a39f7",
+      "jarm": "29d29d00029d29d00042d42d00000000f78d2dc0ce6e5bbc5b8149a4872356",
+      "http_title": "Metasploit - Setup and Configuration",
+      "http_server": "nginx",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022271Z"
+    },
+    {
+      "ip": "185.254.59.244",
+      "port": 3790,
+      "product": "Metasploit",
+      "tags": [
+        "c2"
+      ],
+      "org": "Fastrack Technology",
+      "asn": "AS58580",
+      "isp": "Fastrack Technology",
+      "country": "GB",
+      "city": "London",
+      "last_seen": "2026-11-26T18:38:06.358831",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "localhost",
+      "ssl_issuer": "Rapid7",
+      "ssl_fingerprint": "5ae0fd4815dde34d72ef228b73e7e830d93f80ba0be438f158ac40ad95d5d693",
+      "jarm": "2ad2ad0002ad2ad0002ad2ad2ad2ade1a3c0d7ca6ad8388057924be83dfc6a",
+      "http_title": "Metasploit - Setup and Configuration",
+      "http_server": "nginx",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022276Z"
+    },
+    {
+      "ip": "185.254.59.174",
+      "port": 3790,
+      "product": "Metasploit",
+      "tags": [
+        "c2"
+      ],
+      "org": "Fastrack Technology",
+      "asn": "AS58580",
+      "isp": "Fastrack Technology",
+      "country": "GB",
+      "city": "London",
+      "last_seen": "2026-11-26T18:37:47.319622",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "localhost",
+      "ssl_issuer": "Rapid7",
+      "ssl_fingerprint": "5ae0fd4815dde34d72ef228b73e7e830d93f80ba0be438f158ac40ad95d5d693",
+      "jarm": "2ad2ad0002ad2ad0002ad2ad2ad2ade1a3c0d7ca6ad8388057924be83dfc6a",
+      "http_title": "Metasploit - Setup and Configuration",
+      "http_server": "nginx",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022280Z"
+    },
+    {
+      "ip": "13.50.235.59",
+      "port": 3116,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2",
+        "eol-product"
+      ],
+      "org": "Amazon Data Services Sweden",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "SE",
+      "city": "Stockholm",
+      "last_seen": "2026-11-26T18:37:20.654262",
+      "hostnames": [
+        "ec2-13-50-235-59.eu-north-1.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "SAMSUNG TECHWIN NVR Web Viewer",
+      "http_server": "Apache Coyote/1.0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022283Z"
+    },
+    {
+      "ip": "56.125.183.130",
+      "port": 8291,
+      "product": "Metasploit",
+      "tags": [
+        "cloud",
+        "c2",
+        "eol-product"
+      ],
+      "org": "AWS Asia Pacific (Seoul) Region",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "BR",
+      "city": "S\u00e3o Paulo",
+      "last_seen": "2026-11-26T18:29:43.029945",
+      "hostnames": [
+        "ec2-56-125-183-130.sa-east-1.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "Office Anywhere 2017\u7248 \u7f51\u7edc\u667a\u80fd\u529e\u516c\u7cfb\u7edf",
+      "http_server": "WebSphere Application Server/5.0",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022322Z"
+    },
+    {
+      "ip": "82.38.44.198",
+      "port": 3790,
+      "product": "Metasploit",
+      "tags": [
+        "c2"
+      ],
+      "org": "HOSTKEY B.V.",
+      "asn": "AS395839",
+      "isp": "HOSTKEY-USA - HOSTKEY",
+      "country": "GB",
+      "city": "London",
+      "last_seen": "2026-11-26T18:28:43.267415",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "localhost",
+      "ssl_issuer": "Rapid7",
+      "ssl_fingerprint": "e6b1bda3cb99f4eb9b3c7facdae66bb07ced0ec9d24001834d95544268bc04a7",
+      "jarm": "29d29d00029d29d00042d42d00000000f78d2dc0ce6e5bbc5b8149a4872356",
+      "http_title": "Metasploit - Setup and Configuration",
+      "http_server": "nginx",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022330Z"
+    },
+    {
+      "ip": "185.254.59.243",
+      "port": 3790,
+      "product": "Metasploit",
+      "tags": [
+        "c2"
+      ],
+      "org": "Fastrack Technology",
+      "asn": "AS58580",
+      "isp": "Fastrack Technology",
+      "country": "GB",
+      "city": "London",
+      "last_seen": "2026-11-26T18:28:39.122274",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "localhost",
+      "ssl_issuer": "Rapid7",
+      "ssl_fingerprint": "5ae0fd4815dde34d72ef228b73e7e830d93f80ba0be438f158ac40ad95d5d693",
+      "jarm": "2ad2ad0002ad2ad0002ad2ad2ad2ade1a3c0d7ca6ad8388057924be83dfc6a",
+      "http_title": "Metasploit - Setup and Configuration",
+      "http_server": "nginx",
+      "os": null,
+      "query_matched": "product:\"Metasploit\"",
+      "collected_at": "2026-11-27T20:42:43.022332Z"
+    },
+    {
+      "ip": "45.61.136.233",
+      "port": 31337,
+      "product": "Sliver C2",
+      "tags": [
+        "c2"
+      ],
+      "org": "BL Networks",
+      "asn": "AS399629",
+      "isp": "BL Networks",
+      "country": "US",
+      "city": "Los Angeles",
+      "last_seen": "2026-11-27T15:25:44.479219",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "multiplayer",
+      "ssl_issuer": null,
+      "ssl_fingerprint": "a57a7bdd37a309d2942b9d29da2356af1382bd5cd6b4b2a491323269d3a3f5b5",
+      "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Sliver\"",
+      "collected_at": "2026-11-27T20:42:44.387458Z"
+    },
+    {
+      "ip": "163.52.135.137",
+      "port": 31337,
+      "product": "Sliver C2",
+      "tags": [
+        "c2"
+      ],
+      "org": "CV Griya Cloud Server",
+      "asn": "AS154896",
+      "isp": "CV Griya Cloud Server",
+      "country": "AU",
+      "city": "Sydney",
+      "last_seen": "2026-11-27T15:01:21.103094",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "multiplayer",
+      "ssl_issuer": null,
+      "ssl_fingerprint": "8b982b61f57987a11a23bf538ab7390cca5a66cf10c9129fe4d0dda1784e334c",
+      "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Sliver\"",
+      "collected_at": "2026-11-27T20:42:44.387459Z"
+    },
+    {
+      "ip": "167.172.167.65",
+      "port": 31337,
+      "product": "Sliver C2",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "DigitalOcean, LLC",
+      "asn": "AS14061",
+      "isp": "DigitalOcean, LLC",
+      "country": "DE",
+      "city": "Frankfurt am Main",
+      "last_seen": "2026-11-27T14:05:15.178434",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "multiplayer",
+      "ssl_issuer": null,
+      "ssl_fingerprint": "aba0de3eb3a6dbccf324c0d5cc6aaf5468a2eb7afba7c184be0516e7563833c6",
+      "jarm": "00000000000000000000000000000000000000000000000000000000000000",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Sliver\"",
+      "collected_at": "2026-11-27T20:42:44.387461Z"
+    },
+    {
+      "ip": "154.201.71.182",
+      "port": 31337,
+      "product": "Sliver C2",
+      "tags": [
+        "c2"
+      ],
+      "org": "cognetcloud INC",
+      "asn": "AS401696",
+      "isp": "cognetcloud INC",
+      "country": "HK",
+      "city": "Tseung Kwan O",
+      "last_seen": "2026-11-27T12:32:50.395273",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "multiplayer",
+      "ssl_issuer": null,
+      "ssl_fingerprint": "b1adce070d6a23a26b0f27971c3aac2a7201e159f7fed9ccc0dca586f909715d",
+      "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Sliver\"",
+      "collected_at": "2026-11-27T20:42:44.387463Z"
+    },
+    {
+      "ip": "187.53.82.104",
+      "port": 31337,
+      "product": "Sliver C2",
+      "tags": [
+        "c2"
+      ],
+      "org": "CTCSCI TECH LIMITED",
+      "asn": "AS139659",
+      "isp": "LUCIDACLOUD LIMITED",
+      "country": "BR",
+      "city": "Curitiba",
+      "last_seen": "2026-11-27T08:17:38.173158",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "multiplayer",
+      "ssl_issuer": null,
+      "ssl_fingerprint": "7057f45191125bfb8ada4261b7b253f916d5543092f3278a7c1c8615f799a2af",
+      "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Sliver\"",
+      "collected_at": "2026-11-27T20:42:44.387467Z"
+    },
+    {
+      "ip": "45.116.78.205",
+      "port": 31337,
+      "product": "Sliver C2",
+      "tags": [
+        "c2"
+      ],
+      "org": "Digital Based System Company Limited",
+      "asn": "AS55933",
+      "isp": "Cloudie Limited",
+      "country": "HK",
+      "city": "Hong Kong",
+      "last_seen": "2026-11-27T07:18:22.385278",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "multiplayer",
+      "ssl_issuer": null,
+      "ssl_fingerprint": "2f63ee6e76198ba4ec8b75421b587f17d81fb37b4c474470249e0fbcf9ddb100",
+      "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Sliver\"",
+      "collected_at": "2026-11-27T20:42:44.387470Z"
+    },
+    {
+      "ip": "85.239.231.39",
+      "port": 31337,
+      "product": "Sliver C2",
+      "tags": [
+        "c2"
+      ],
+      "org": "Contabo GmbH",
+      "asn": "AS40021",
+      "isp": "Contabo Inc.",
+      "country": "US",
+      "city": "New York City",
+      "last_seen": "2026-11-27T07:11:17.476480",
+      "hostnames": [
+        "vmi3294431.contaboserver.net"
+      ],
+      "domains": [
+        "contaboserver.net"
+      ],
+      "ssl_cn": "multiplayer",
+      "ssl_issuer": null,
+      "ssl_fingerprint": "ae6559e72c3f4d4fb71f3980490f476ba9fdcf00fd5968e106aaba8355da638f",
+      "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Sliver\"",
+      "collected_at": "2026-11-27T20:42:44.387490Z"
+    },
+    {
+      "ip": "119.28.112.56",
+      "port": 31337,
+      "product": "Sliver C2",
+      "tags": [
+        "c2"
+      ],
+      "org": "Tencent cloud computing (Beijing) Co., Ltd.",
+      "asn": "AS132203",
+      "isp": "Tencent Building, Kejizhongyi Avenue",
+      "country": "SG",
+      "city": "Singapore",
+      "last_seen": "2026-11-27T07:11:01.551944",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "multiplayer",
+      "ssl_issuer": null,
+      "ssl_fingerprint": "14363745f830b123a48686f296daf3f019ff9f3b3c0afebc0a9e5689536aff8a",
+      "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Sliver\"",
+      "collected_at": "2026-11-27T20:42:44.387494Z"
+    },
+    {
+      "ip": "103.236.55.31",
+      "port": 31337,
+      "product": "Sliver C2",
+      "tags": [
+        "c2"
+      ],
+      "org": "Shenzhen Yunshang Wuyou Network Technology Co., Ltd",
+      "asn": "AS4816",
+      "isp": "China Telecom (Group)",
+      "country": "CN",
+      "city": "Shanghai",
+      "last_seen": "2026-11-27T07:10:56.629598",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "multiplayer",
+      "ssl_issuer": null,
+      "ssl_fingerprint": "78e1b6f770ef59a38514c60603a2ce6026533e83ece685acffb7821bc483f0c5",
+      "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Sliver\"",
+      "collected_at": "2026-11-27T20:42:44.387496Z"
+    },
+    {
+      "ip": "103.194.106.205",
+      "port": 31337,
+      "product": "Sliver C2",
+      "tags": [
+        "c2"
+      ],
+      "org": "Antbox Networks Limited",
+      "asn": "AS138995",
+      "isp": "Antbox Networks Limited",
+      "country": "HK",
+      "city": "Tseung Kwan O",
+      "last_seen": "2026-11-27T07:06:07.781420",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "multiplayer",
+      "ssl_issuer": null,
+      "ssl_fingerprint": "5eb823970922849be92cd2c7625fb76e211e020a003ee4e9d50269bad570ed97",
+      "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Sliver\"",
+      "collected_at": "2026-11-27T20:42:44.387518Z"
+    },
+    {
+      "ip": "82.27.118.197",
+      "port": 31337,
+      "product": "Sliver C2",
+      "tags": [
+        "c2"
+      ],
+      "org": "HOSTKEY B.V.",
+      "asn": "AS57043",
+      "isp": "HOSTKEY B.V.",
+      "country": "US",
+      "city": "New York City",
+      "last_seen": "2026-11-27T07:05:52.361065",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "multiplayer",
+      "ssl_issuer": null,
+      "ssl_fingerprint": "1ebd06e48fb639c655d57779fe8d676f028ed0218bc4b07c7a99f1ec9df4ab76",
+      "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Sliver\"",
+      "collected_at": "2026-11-27T20:42:44.387523Z"
+    },
+    {
+      "ip": "104.255.152.104",
+      "port": 31337,
+      "product": "Sliver C2",
+      "tags": [
+        "c2"
+      ],
+      "org": "Netminders Server Hosting",
+      "asn": "AS7040",
+      "isp": "Netminders Server Hosting",
+      "country": "CA",
+      "city": "Toronto",
+      "last_seen": "2026-11-27T04:40:28.611979",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "multiplayer",
+      "ssl_issuer": null,
+      "ssl_fingerprint": "a7dd8a789d5c063cb2697f11e3ad0873f2af280a9d526be4a85a08c688b522d6",
+      "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Sliver\"",
+      "collected_at": "2026-11-27T20:42:44.387534Z"
+    },
+    {
+      "ip": "146.190.13.16",
+      "port": 31337,
+      "product": "Sliver C2",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "DigitalOcean, LLC",
+      "asn": "AS14061",
+      "isp": "DigitalOcean, LLC",
+      "country": "US",
+      "city": "Santa Clara",
+      "last_seen": "2026-11-27T01:03:00.079251",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "multiplayer",
+      "ssl_issuer": null,
+      "ssl_fingerprint": "e2ba9892df992814d5274f5646093210df96075b3bc77b8827e1a8f874c2b1a7",
+      "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Sliver\"",
+      "collected_at": "2026-11-27T20:42:44.387536Z"
+    },
+    {
+      "ip": "206.187.201.83",
+      "port": 31337,
+      "product": "Sliver C2",
+      "tags": [
+        "c2"
+      ],
+      "org": "Skyvoro Inc",
+      "asn": "AS137899",
+      "isp": "I LAYER LIMITED",
+      "country": "US",
+      "city": "Lehi",
+      "last_seen": "2026-11-27T00:32:13.354370",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "multiplayer",
+      "ssl_issuer": null,
+      "ssl_fingerprint": "fae6faff89a6262fbe3aa2fddff1eeb5661e190cade5466e61babfd9bd735d1d",
+      "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Sliver\"",
+      "collected_at": "2026-11-27T20:42:44.387542Z"
+    },
+    {
+      "ip": "103.67.162.131",
+      "port": 31337,
+      "product": "Sliver C2",
+      "tags": [
+        "c2"
+      ],
+      "org": "Thoi MMO Company Limited",
+      "asn": "AS150895",
+      "isp": "EZTECH-VN - EZ TECHNOLOGY COMPANY LIMITED",
+      "country": "VN",
+      "city": "Ho Chi Minh City",
+      "last_seen": "2026-11-27T00:21:53.127259",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "multiplayer",
+      "ssl_issuer": null,
+      "ssl_fingerprint": "1808ef9c5e0a911c6cede5447b52f70c2a96470a1a482424a571d4f3c96f6367",
+      "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Sliver\"",
+      "collected_at": "2026-11-27T20:42:44.387552Z"
+    },
+    {
+      "ip": "209.38.84.233",
+      "port": 31337,
+      "product": "Sliver C2",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "DigitalOcean, LLC",
+      "asn": "AS14061",
+      "isp": "DigitalOcean, LLC",
+      "country": "AU",
+      "city": "Sydney",
+      "last_seen": "2026-11-27T00:20:29.908935",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "multiplayer",
+      "ssl_issuer": null,
+      "ssl_fingerprint": "b9b059fb6e016bebcea0a9209b6347bc97710a1337338e773f29f793463ae5cb",
+      "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Sliver\"",
+      "collected_at": "2026-11-27T20:42:44.387556Z"
+    },
+    {
+      "ip": "177.3.92.247",
+      "port": 31337,
+      "product": "Sliver C2",
+      "tags": [
+        "c2"
+      ],
+      "org": "JT TELECOM INTERNATIONAL PTE.LTD.",
+      "asn": "AS137535",
+      "isp": "JT TELECOM INTERNATIONAL PTE.LTD.",
+      "country": "BR",
+      "city": "Curitiba",
+      "last_seen": "2026-11-27T00:19:24.647542",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "multiplayer",
+      "ssl_issuer": null,
+      "ssl_fingerprint": "a41d80d6e6192a11b5ca61265589a433851258e3fbda4af0774eb506be308727",
+      "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Sliver\"",
+      "collected_at": "2026-11-27T20:42:44.387558Z"
+    },
+    {
+      "ip": "34.73.161.122",
+      "port": 31337,
+      "product": "Sliver C2",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "Google LLC",
+      "asn": "AS396982",
+      "isp": "Google LLC",
+      "country": "US",
+      "city": "North Charleston",
+      "last_seen": "2026-11-27T00:17:52.737496",
+      "hostnames": [
+        "122.161.73.34.bc.googleusercontent.com"
+      ],
+      "domains": [
+        "googleusercontent.com"
+      ],
+      "ssl_cn": "multiplayer",
+      "ssl_issuer": null,
+      "ssl_fingerprint": "8e3ac9ca099f254fe51fe3d7673e42480cff3875c97d3bcf41bdd0c548da2de4",
+      "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Sliver\"",
+      "collected_at": "2026-11-27T20:42:44.387566Z"
+    },
+    {
+      "ip": "45.207.219.61",
+      "port": 31337,
+      "product": "Sliver C2",
+      "tags": [
+        "c2"
+      ],
+      "org": "cognetcloud INC",
+      "asn": "AS401701",
+      "isp": "cognetcloud INC",
+      "country": "HK",
+      "city": "Hong Kong",
+      "last_seen": "2026-11-27T00:14:45.928539",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "multiplayer",
+      "ssl_issuer": null,
+      "ssl_fingerprint": "09598ab3e00d5a73d54c4ee52385c2c3bf1bcde085c760423961222f46631466",
+      "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Sliver\"",
+      "collected_at": "2026-11-27T20:42:44.387581Z"
+    },
+    {
+      "ip": "157.254.221.36",
+      "port": 31337,
+      "product": "Sliver C2",
+      "tags": [
+        "c2"
+      ],
+      "org": "Internet Utilities NA LLC",
+      "asn": "AS14315",
+      "isp": "1GSERVERS, LLC",
+      "country": "US",
+      "city": "Phoenix",
+      "last_seen": "2026-11-26T19:04:13.162357",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "multiplayer",
+      "ssl_issuer": null,
+      "ssl_fingerprint": "702690e558fa8379a1ff3460a31bece756dea8e93a53ed24d55924412fb0cab8",
+      "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Sliver\"",
+      "collected_at": "2026-11-27T20:42:44.387585Z"
+    },
+    {
+      "ip": "154.12.85.96",
+      "port": 31337,
+      "product": "Sliver C2",
+      "tags": [
+        "c2"
+      ],
+      "org": "Cogent Communications, LLC",
+      "asn": "AS401701",
+      "isp": "cognetcloud INC",
+      "country": "HK",
+      "city": "Hoi Fu Court",
+      "last_seen": "2026-11-26T13:53:17.208226",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "multiplayer",
+      "ssl_issuer": null,
+      "ssl_fingerprint": "2249e540a1dbd0cfd3c7daef8a0f0305ba89132d7d16f2a0c8577829aa273b03",
+      "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Sliver\"",
+      "collected_at": "2026-11-27T20:42:44.387597Z"
+    },
+    {
+      "ip": "68.183.167.196",
+      "port": 31337,
+      "product": "Sliver C2",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "DigitalOcean, LLC",
+      "asn": "AS14061",
+      "isp": "DigitalOcean, LLC",
+      "country": "US",
+      "city": "Santa Clara",
+      "last_seen": "2026-11-26T13:52:20.374925",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "multiplayer",
+      "ssl_issuer": null,
+      "ssl_fingerprint": "2c3df223df2e2a18222d613ded5e85e5da6dd0b93c0cffc2351cfcf829fd2572",
+      "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Sliver\"",
+      "collected_at": "2026-11-27T20:42:44.387600Z"
+    },
+    {
+      "ip": "201.79.41.80",
+      "port": 31337,
+      "product": "Sliver C2",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "DigitalOcean, LLC",
+      "asn": "AS14061",
+      "isp": "DigitalOcean, LLC",
+      "country": "BR",
+      "city": "Serra",
+      "last_seen": "2026-11-26T13:51:07.698598",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "multiplayer",
+      "ssl_issuer": null,
+      "ssl_fingerprint": "76d449fe7f70f0b4a82d0444220bf3e5ed4bd3bb90ef218f87745c2b5f7d5413",
+      "jarm": "00000000000000000043d43d00043de2a97eabb398317329f027c66e4c1b01",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "product:\"Sliver\"",
+      "collected_at": "2026-11-27T20:42:44.387605Z"
+    },
+    {
+      "ip": "54.250.175.118",
+      "port": 80,
+      "product": "Brute Ratel C4",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "Amazon.com, Inc.",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "JP",
+      "city": "Tokyo",
+      "last_seen": "2026-11-23T03:45:02.126822",
+      "hostnames": [
+        "ec2-54-250-175-118.ap-northeast-1.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": null,
+      "http_server": "awselb/2.0",
+      "os": null,
+      "query_matched": "product:\"Brute Ratel\"",
+      "collected_at": "2026-11-27T20:42:45.535397Z"
+    },
+    {
+      "ip": "104.207.93.167",
+      "port": 443,
+      "product": "Havoc C2",
+      "tags": [
+        "c2"
+      ],
+      "org": "Namecheap, Inc.",
+      "asn": "AS22612",
+      "isp": "Namecheap, Inc.",
+      "country": "US",
+      "city": "Las Vegas",
+      "last_seen": "2026-11-25T13:41:59.488895",
+      "hostnames": [
+        "towering-breast.rdns.hosting.spaceship.net"
+      ],
+      "domains": [
+        "spaceship.net"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "404 Not Found",
+      "http_server": "nginx",
+      "os": null,
+      "query_matched": "product:\"Havoc\"",
+      "collected_at": "2026-11-27T20:42:46.774763Z"
+    },
+    {
+      "ip": "185.233.166.127",
+      "port": 8080,
+      "product": "Havoc C2",
+      "tags": [
+        "c2"
+      ],
+      "org": "Company 655e5fc8eNNWHV3A",
+      "asn": "AS398256",
+      "isp": "Ultahost, Inc.",
+      "country": "US",
+      "city": "Dallas",
+      "last_seen": "2026-11-25T10:58:41.384006",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": null,
+      "ssl_issuer": null,
+      "ssl_fingerprint": null,
+      "jarm": null,
+      "http_title": "404 Not Found",
+      "http_server": "nginx",
+      "os": null,
+      "query_matched": "product:\"Havoc\"",
+      "collected_at": "2026-11-27T20:42:46.774765Z"
+    },
+    {
+      "ip": "8.212.181.6",
+      "port": 443,
+      "product": "Havoc C2",
+      "tags": [
+        "cloud",
+        "c2",
+        "self-signed"
+      ],
+      "org": "Alibaba Cloud PH",
+      "asn": "AS45102",
+      "isp": "Alibaba (US) Technology Co., Ltd.",
+      "country": "PH",
+      "city": "Manila",
+      "last_seen": "2026-11-22T01:10:21.479147",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "172.18.39.119",
+      "ssl_issuer": null,
+      "ssl_fingerprint": "f0f6b42401fde83c5c78a9c7e1ac1a061764d14179aceff8be6835704174980a",
+      "jarm": "3fd21b20d00000021c43d21b21b43d76e1f79b8645e08ae7fa8f07eb5e4202",
+      "http_title": "404 Not Found",
+      "http_server": "nginx",
+      "os": null,
+      "query_matched": "product:\"Havoc\"",
+      "collected_at": "2026-11-27T20:42:46.774775Z"
+    },
+    {
+      "ip": "103.67.162.131",
+      "port": 7443,
+      "product": "Mythic",
+      "tags": [
+        "c2",
+        "eol-product"
+      ],
+      "org": "Thoi MMO Company Limited",
+      "asn": "AS150895",
+      "isp": "EZTECH-VN - EZ TECHNOLOGY COMPANY LIMITED",
+      "country": "VN",
+      "city": "Ho Chi Minh City",
+      "last_seen": "2026-11-27T19:55:52.128714",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": null,
+      "ssl_issuer": "Mythic",
+      "ssl_fingerprint": "4a40f3aeba4d452153546116b649e5c7ff2b4eb8ad975c7351e909a89f9729ee",
+      "jarm": "1dd40d40d00040d00042d43d000000831b6af40378e2dd35eeac4e9311926e",
+      "http_title": "Mythic",
+      "http_server": "nginx/1.25.5",
+      "os": null,
+      "query_matched": "product:\"Mythic\"",
+      "collected_at": "2026-11-27T20:42:48.138171Z"
+    },
+    {
+      "ip": "144.24.15.130",
+      "port": 7443,
+      "product": "Mythic",
+      "tags": [
+        "cloud",
+        "c2",
+        "eol-product"
+      ],
+      "org": "Oracle Svenska AB",
+      "asn": "AS31898",
+      "isp": "Oracle Corporation",
+      "country": "US",
+      "city": "Phoenix",
+      "last_seen": "2026-11-27T19:54:31.080208",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": null,
+      "ssl_issuer": "Mythic",
+      "ssl_fingerprint": "d6d9960e8a947f40596ec77d54142172687dba580d1a72094e346c5813fc1200",
+      "jarm": "1dd40d40d00040d00042d43d000000831b6af40378e2dd35eeac4e9311926e",
+      "http_title": "Mythic",
+      "http_server": "nginx/1.25.5",
+      "os": null,
+      "query_matched": "product:\"Mythic\"",
+      "collected_at": "2026-11-27T20:42:48.138177Z"
+    },
+    {
+      "ip": "108.61.216.142",
+      "port": 7443,
+      "product": "Mythic",
+      "tags": [
+        "cloud",
+        "c2"
+      ],
+      "org": "Vultr Holdings, LLC",
+      "asn": "AS20473",
+      "isp": "The Constant Company, LLC",
+      "country": "US",
+      "city": "Los Angeles",
+      "last_seen": "2026-11-23T01:01:41.452628",
+      "hostnames": [
+        "108.61.216.142.vultrusercontent.com"
+      ],
+      "domains": [
+        "vultrusercontent.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": "Mythic",
+      "ssl_fingerprint": "41011ac410eb74dd71ae907eaf5e02651341f689acc484632bc471b50a50a1ea",
+      "jarm": "1dd40d40d00040d00042d43d000000831b6af40378e2dd35eeac4e9311926e",
+      "http_title": "Mythic",
+      "http_server": "nginx/1.31.9",
+      "os": null,
+      "query_matched": "product:\"Mythic\"",
+      "collected_at": "2026-11-27T20:42:48.138214Z"
+    },
+    {
+      "ip": "128.14.72.16",
+      "port": 30452,
+      "product": null,
+      "tags": [],
+      "org": "ZENLA-1",
+      "asn": "AS21859",
+      "isp": "Zenlayer Inc",
+      "country": "US",
+      "city": "Los Angeles",
+      "last_seen": "2026-11-27T16:25:57.313695",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "Unknown",
+      "ssl_issuer": "Internet Widgits Pty Ltd",
+      "ssl_fingerprint": "45d1afbf6da00273beb7a80dbf0ade71f6060348dfb67271f295522ebc392594",
+      "jarm": "07d14d16d21d21d00042d41d00041de5fb3038104f457d92ba02e9311512c2",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:07d14d16d21d21d00042d41d00041de5fb3038104f457d92ba02e9311512c2",
+      "collected_at": "2026-11-27T20:42:51.334342Z"
+    },
+    {
+      "ip": "98.96.227.21",
+      "port": 30452,
+      "product": null,
+      "tags": [],
+      "org": "Zenlayer Inc",
+      "asn": "AS21859",
+      "isp": "Zenlayer Inc",
+      "country": "US",
+      "city": "Los Angeles",
+      "last_seen": "2026-11-23T08:33:47.348556",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "Unknown",
+      "ssl_issuer": "Internet Widgits Pty Ltd",
+      "ssl_fingerprint": "45d1afbf6da00273beb7a80dbf0ade71f6060348dfb67271f295522ebc392594",
+      "jarm": "07d14d16d21d21d00042d41d00041de5fb3038104f457d92ba02e9311512c2",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:07d14d16d21d21d00042d41d00041de5fb3038104f457d92ba02e9311512c2",
+      "collected_at": "2026-11-27T20:42:51.334431Z"
+    },
+    {
+      "ip": "52.236.132.24",
+      "port": 443,
+      "product": null,
+      "tags": [
+        "cloud"
+      ],
+      "org": "Microsoft Corporation",
+      "asn": "AS8075",
+      "isp": "Microsoft Corporation",
+      "country": "NL",
+      "city": "Amsterdam",
+      "last_seen": "2026-11-22T19:01:30.524594",
+      "hostnames": [
+        "tracktable.nl"
+      ],
+      "domains": [
+        "tracktable.nl"
+      ],
+      "ssl_cn": "*.tracktable.nl",
+      "ssl_issuer": "Sectigo Limited",
+      "ssl_fingerprint": "23d71902f54bcee22660c547edc58688b6dcc61a35c1f98bfdc67b6bd233610d",
+      "jarm": "07d14d16d21d21d00042d41d00041de5fb3038104f457d92ba02e9311512c2",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:07d14d16d21d21d00042d41d00041de5fb3038104f457d92ba02e9311512c2",
+      "collected_at": "2026-11-27T20:42:51.334437Z"
+    },
+    {
+      "ip": "195.89.243.38",
+      "port": 5061,
+      "product": null,
+      "tags": [],
+      "org": "PAYZONE UK LIMITED",
+      "asn": "AS1273",
+      "isp": "CW - IDDQD",
+      "country": "GB",
+      "city": "High Wycombe",
+      "last_seen": "2026-11-22T12:25:13.136387",
+      "hostnames": [
+        "takepayments.com"
+      ],
+      "domains": [
+        "takepayments.com"
+      ],
+      "ssl_cn": "*.takepayments.com",
+      "ssl_issuer": "DigiCert Inc",
+      "ssl_fingerprint": "5627aa7ce7bb452028a5c0e1fdef6634ae6836f931f7082f7c106f8a6791a7ad",
+      "jarm": "07d14d16d21d21d00042d41d00041de5fb3038104f457d92ba02e9311512c2",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:07d14d16d21d21d00042d41d00041de5fb3038104f457d92ba02e9311512c2",
+      "collected_at": "2026-11-27T20:42:51.334447Z"
+    },
+    {
+      "ip": "20.200.88.3",
+      "port": 9094,
+      "product": null,
+      "tags": [
+        "cloud"
+      ],
+      "org": "Microsoft Corporation",
+      "asn": "AS8075",
+      "isp": "Microsoft Corporation",
+      "country": "CA",
+      "city": "Toronto",
+      "last_seen": "2026-11-21T23:55:13.916510",
+      "hostnames": [
+        "searchCluster-kafka02-dev.grandtoy.ca",
+        "searchCluster-kafka03-dev.grandtoy.ca",
+        "searchCluster-kafka01-dev.grandtoy.ca",
+        "searchCluster-dev.grandtoy.ca"
+      ],
+      "domains": [
+        "grandtoy.ca"
+      ],
+      "ssl_cn": "searchCluster-dev.grandtoy.ca",
+      "ssl_issuer": "DigiCert Inc",
+      "ssl_fingerprint": "bf417416c314ca6cb9f84cd2f7f2105733bd60b9a018f1563000b44af9058478",
+      "jarm": "07d14d16d21d21d00042d41d00041de5fb3038104f457d92ba02e9311512c2",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:07d14d16d21d21d00042d41d00041de5fb3038104f457d92ba02e9311512c2",
+      "collected_at": "2026-11-27T20:42:51.334455Z"
+    },
+    {
+      "ip": "20.121.201.12",
+      "port": 995,
+      "product": null,
+      "tags": [
+        "cloud"
+      ],
+      "org": "Microsoft Corporation",
+      "asn": "AS8075",
+      "isp": "Microsoft Corporation",
+      "country": "US",
+      "city": "Ashburn",
+      "last_seen": "2026-11-27T20:35:55.119032",
+      "hostnames": [
+        "use.azure.cterafs.com"
+      ],
+      "domains": [
+        "cterafs.com"
+      ],
+      "ssl_cn": "*.use.azure.cterafs.com",
+      "ssl_issuer": "GoDaddy.com, Inc.",
+      "ssl_fingerprint": "dad57c547c8647e19055fe8eff642fb1f2c8bd75e82f7e3d1f150a1b1bc62f7b",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858903Z"
+    },
+    {
+      "ip": "211.46.114.85",
+      "port": 993,
+      "product": null,
+      "tags": [],
+      "org": "Korea Telecom",
+      "asn": "AS55615",
+      "isp": "DOUZONEBIZON",
+      "country": "KR",
+      "city": "Incheon",
+      "last_seen": "2026-11-27T20:34:14.149260",
+      "hostnames": [
+        "amaranth10.com"
+      ],
+      "domains": [
+        "amaranth10.com"
+      ],
+      "ssl_cn": "*.amaranth10.com",
+      "ssl_issuer": "Sectigo Limited",
+      "ssl_fingerprint": "ff8942d5784a7c9cc90382d1f7bbdd0b4177212058ca0f70cf63e726fd1cd251",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858915Z"
+    },
+    {
+      "ip": "211.248.169.151",
+      "port": 465,
+      "product": null,
+      "tags": [],
+      "org": "Korea Telecom",
+      "asn": "AS4766",
+      "isp": "Korea Telecom",
+      "country": "KR",
+      "city": "Seoul",
+      "last_seen": "2026-11-27T20:33:58.070768",
+      "hostnames": [
+        "gaonchips.com"
+      ],
+      "domains": [
+        "gaonchips.com"
+      ],
+      "ssl_cn": "*.gaonchips.com",
+      "ssl_issuer": "DigiCert Inc",
+      "ssl_fingerprint": "f07212ec07e614a7c9527ff5aadc0b58b3bd03f4711a1de700109a3dcfc72723",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858917Z"
+    },
+    {
+      "ip": "174.136.202.35",
+      "port": 443,
+      "product": null,
+      "tags": [
+        "pqc"
+      ],
+      "org": "AME Hosting LLC",
+      "asn": "AS399244",
+      "isp": "AME Hosting LLC",
+      "country": "US",
+      "city": "Ashburn",
+      "last_seen": "2026-11-27T20:32:39.069934",
+      "hostnames": [
+        "bloom.host",
+        "noob-friendly.com"
+      ],
+      "domains": [
+        "bloom.host",
+        "noob-friendly.com"
+      ],
+      "ssl_cn": "noob-friendly.com",
+      "ssl_issuer": "Let's Encrypt",
+      "ssl_fingerprint": "eb159ed2c702e7e971e5a2082d854f5f1df282da0205fffeb2dfdefd6ba693f6",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858919Z"
+    },
+    {
+      "ip": "142.44.212.130",
+      "port": 465,
+      "product": null,
+      "tags": [],
+      "org": "OVH Hosting, Inc.",
+      "asn": "AS16276",
+      "isp": "OVH SAS",
+      "country": "CA",
+      "city": "Montr\u00e9al",
+      "last_seen": "2026-11-27T20:30:32.472912",
+      "hostnames": [
+        "mx2.brimstonecottage.uk"
+      ],
+      "domains": [
+        "brimstonecottage.uk"
+      ],
+      "ssl_cn": "mx2.brimstonecottage.uk",
+      "ssl_issuer": "Let's Encrypt",
+      "ssl_fingerprint": "cc91e70e7a5c9479acc3113ddf037feab01da0c75826d139263ec1305822a80e",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858921Z"
+    },
+    {
+      "ip": "124.187.42.138",
+      "port": 465,
+      "product": null,
+      "tags": [],
+      "org": "Telstra Limited",
+      "asn": "AS1221",
+      "isp": "Telstra Limited",
+      "country": "AU",
+      "city": "Brisbane",
+      "last_seen": "2026-11-27T20:30:22.613145",
+      "hostnames": [
+        "cloudsands.com.au",
+        "cpe-124-187-42-138.static.qld.asp.telstra.net"
+      ],
+      "domains": [
+        "cloudsands.com.au",
+        "telstra.net"
+      ],
+      "ssl_cn": "*.cloudsands.com.au",
+      "ssl_issuer": "DigiCert Inc",
+      "ssl_fingerprint": "740d8658abfc4f330028b72b8fa270afa98e7635c2b98ecd8857ec34fa4b9b51",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858923Z"
+    },
+    {
+      "ip": "5.78.112.247",
+      "port": 9093,
+      "product": null,
+      "tags": [],
+      "org": "Hetzner Online GmbH",
+      "asn": "AS212317",
+      "isp": "Hetzner Online GmbH",
+      "country": "US",
+      "city": "Hillsboro",
+      "last_seen": "2026-11-27T20:29:40.741880",
+      "hostnames": [
+        "static.247.112.78.5.clients.your-server.de"
+      ],
+      "domains": [
+        "your-server.de"
+      ],
+      "ssl_cn": "kafka-us-01.umami.dev",
+      "ssl_issuer": "Umami",
+      "ssl_fingerprint": "672c25814f94cd7a64d9e2c1cafe4907c86b31d1c1137069999496489b8ee1b6",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858925Z"
+    },
+    {
+      "ip": "71.185.26.143",
+      "port": 443,
+      "product": "Apache httpd",
+      "tags": [],
+      "org": "Verizon Business",
+      "asn": "AS701",
+      "isp": "Verizon Business",
+      "country": "US",
+      "city": "Glenside",
+      "last_seen": "2026-11-27T20:29:02.923178",
+      "hostnames": [
+        "print.cairn.edu",
+        "selfservice.cairn.edu",
+        "cairn.edu",
+        "redirect.cairn.edu",
+        "blog2016.cairn.edu",
+        "intranet.cairn.edu",
+        "ip.cairn.edu",
+        "operatheater.cairn.edu",
+        "spam.cairn.edu",
+        "static-71-185-26-143.phlapa.fios.verizon.net",
+        "blog.cairn.edu",
+        "events.cairn.edu"
+      ],
+      "domains": [
+        "cairn.edu",
+        "verizon.net"
+      ],
+      "ssl_cn": "*.cairn.edu",
+      "ssl_issuer": "DigiCert Inc",
+      "ssl_fingerprint": "d2c90c1c8ef4c4bb9f03c1e403cc5224164cd651757fa79fcabb4676f7471e51",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": "302 Found",
+      "http_server": "Apache/2.4.58 (Ubuntu)",
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858927Z"
+    },
+    {
+      "ip": "20.106.65.205",
+      "port": 9092,
+      "product": null,
+      "tags": [
+        "cloud"
+      ],
+      "org": "Microsoft Corporation",
+      "asn": "AS8075",
+      "isp": "Microsoft Corporation",
+      "country": "US",
+      "city": "Phoenix",
+      "last_seen": "2026-11-27T20:28:51.307107",
+      "hostnames": [
+        "ic3-media-waimeabay.waimeabay-msit.azclient.ms"
+      ],
+      "domains": [
+        "azclient.ms"
+      ],
+      "ssl_cn": "ic3-media-waimeabay.waimeabay-msit.azclient.ms",
+      "ssl_issuer": null,
+      "ssl_fingerprint": "e3aa6fe1e719bb74e136b3ccf67a60ee66091b846552de6d086542503273b050",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858929Z"
+    },
+    {
+      "ip": "71.185.26.173",
+      "port": 443,
+      "product": "Nextcloud",
+      "tags": [],
+      "org": "Verizon Business",
+      "asn": "AS701",
+      "isp": "Verizon Business",
+      "country": "US",
+      "city": "Glenside",
+      "last_seen": "2026-11-27T20:28:28.398750",
+      "hostnames": [
+        "static-71-185-26-173.phlapa.fios.verizon.net",
+        "cloud.cairn.edu",
+        "cairn.edu"
+      ],
+      "domains": [
+        "verizon.net",
+        "cairn.edu"
+      ],
+      "ssl_cn": "*.cairn.edu",
+      "ssl_issuer": "DigiCert Inc",
+      "ssl_fingerprint": "41ad82e06cd75e64e69ca3029d47444fe3393688f34143416129ebbb5d818792",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": "\n\t\t\tLogin \u2013 Cairn Cloud\t\t",
+      "http_server": "Apache/2.4.52 (Ubuntu)",
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858931Z"
+    },
+    {
+      "ip": "121.147.141.67",
+      "port": 465,
+      "product": null,
+      "tags": [],
+      "org": "Korea Telecom",
+      "asn": "AS4766",
+      "isp": "Korea Telecom",
+      "country": "KR",
+      "city": "Gwangju",
+      "last_seen": "2026-11-27T20:27:12.725935",
+      "hostnames": [
+        "gw.hiks.or.kr",
+        "erp.hiks.or.kr",
+        "mail.hiks.or.kr"
+      ],
+      "domains": [
+        "hiks.or.kr"
+      ],
+      "ssl_cn": "gw.hiks.or.kr",
+      "ssl_issuer": "DigiCert Inc",
+      "ssl_fingerprint": "65461c390f6de66a69c135e6242ae3650e406b8f2a020595d45a5fd1969ce7ca",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858932Z"
+    },
+    {
+      "ip": "1.244.118.150",
+      "port": 465,
+      "product": null,
+      "tags": [],
+      "org": "SK Broadband Co Ltd",
+      "asn": "AS55615",
+      "isp": "DOUZONEBIZON",
+      "country": "KR",
+      "city": "W\u014fnju",
+      "last_seen": "2026-11-27T20:27:08.164725",
+      "hostnames": [
+        "mail.cenict.co.kr",
+        "boninfo.co.kr",
+        "mail.boninfo.co.kr"
+      ],
+      "domains": [
+        "cenict.co.kr",
+        "boninfo.co.kr"
+      ],
+      "ssl_cn": "*.boninfo.co.kr",
+      "ssl_issuer": "Sectigo Limited",
+      "ssl_fingerprint": "cb4dadb86debbc643b9d6ba578dfd089b6189ecdb537ed8986d63c3e978d8b48",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858934Z"
+    },
+    {
+      "ip": "64.251.134.145",
+      "port": 993,
+      "product": null,
+      "tags": [],
+      "org": "Fidelity Communication International Inc.",
+      "asn": "AS11976",
+      "isp": "Fidelity Communication International Inc.",
+      "country": "US",
+      "city": "Rolla",
+      "last_seen": "2026-11-27T20:26:53.083307",
+      "hostnames": [
+        "mfwbooks.com",
+        "dogwood.mfwbooks.com"
+      ],
+      "domains": [
+        "mfwbooks.com"
+      ],
+      "ssl_cn": "*.mfwbooks.com",
+      "ssl_issuer": "DigiCert Inc",
+      "ssl_fingerprint": "93ffd0223598b493f15fb8c4f16317a913a703ea760e0047980eb0277b07e40f",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858938Z"
+    },
+    {
+      "ip": "34.120.15.129",
+      "port": 8443,
+      "product": null,
+      "tags": [
+        "cloud"
+      ],
+      "org": "Google LLC",
+      "asn": "AS396982",
+      "isp": "Google LLC",
+      "country": "US",
+      "city": "Kansas City",
+      "last_seen": "2026-11-27T20:26:36.724348",
+      "hostnames": [
+        "129.15.120.34.bc.googleusercontent.com"
+      ],
+      "domains": [
+        "googleusercontent.com"
+      ],
+      "ssl_cn": "b2b.kemet.com",
+      "ssl_issuer": null,
+      "ssl_fingerprint": "38a8e8a29cb28a2ae448938c04020af4f0d240c7525a0e4d18f3835ece618b61",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858940Z"
+    },
+    {
+      "ip": "84.252.8.28",
+      "port": 49684,
+      "product": null,
+      "tags": [
+        "self-signed"
+      ],
+      "org": "A1 Bulgaria EAD",
+      "asn": "AS13124",
+      "isp": "A1 Bulgaria EAD",
+      "country": "BG",
+      "city": "Petrich",
+      "last_seen": "2026-11-27T20:26:23.227529",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "LSI",
+      "ssl_issuer": "LSI",
+      "ssl_fingerprint": "1ebc2fae8b8a5a0a3b427a058b8fd3f791de2afe48b2ed130f00da755afb1cca",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": "Windows 7 or 8",
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858941Z"
+    },
+    {
+      "ip": "20.220.17.22",
+      "port": 8779,
+      "product": null,
+      "tags": [
+        "cloud"
+      ],
+      "org": "Microsoft Corporation",
+      "asn": "AS8075",
+      "isp": "Microsoft Corporation",
+      "country": "CA",
+      "city": "Toronto",
+      "last_seen": "2026-11-27T20:24:35.381850",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "Teranet Preprod",
+      "ssl_issuer": "Ascertia Limited",
+      "ssl_fingerprint": "c9ea85e13f0f538caa6d4fb42f590323008e4e6d8c19ce94b5edcec66efa610f",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858946Z"
+    },
+    {
+      "ip": "137.204.21.35",
+      "port": 443,
+      "product": null,
+      "tags": [],
+      "org": "ALMA MATER STUDIORUM - Universita' di Bologna",
+      "asn": "AS137",
+      "isp": "Consortium GARR",
+      "country": "IT",
+      "city": "Bologna",
+      "last_seen": "2026-11-27T20:23:10.489223",
+      "hostnames": [
+        "www.webgarage.unibo.it",
+        "webgarage.unibo.it"
+      ],
+      "domains": [
+        "unibo.it"
+      ],
+      "ssl_cn": "webgarage.unibo.it",
+      "ssl_issuer": "Hellenic Academic and Research Institutions CA",
+      "ssl_fingerprint": "4e06b689c145f065d6457bc8fde59fcaa728921f2e6edf0901e0688bea29437c",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858949Z"
+    },
+    {
+      "ip": "74.39.152.247",
+      "port": 8060,
+      "product": null,
+      "tags": [
+        "self-signed"
+      ],
+      "org": "Verizon Business",
+      "asn": "AS5650",
+      "isp": "Frontier Communications of America, Inc.",
+      "country": "US",
+      "city": "Rochester",
+      "last_seen": "2026-11-27T20:23:02.007984",
+      "hostnames": [
+        "74-39-152-247.vng01.roch.ny.frontiernet.net"
+      ],
+      "domains": [
+        "frontiernet.net"
+      ],
+      "ssl_cn": "EXP10941SRV:8060",
+      "ssl_issuer": "Inductive Automation",
+      "ssl_fingerprint": "d0ee300ab5193057fbee1aa1cd4b6bc8af3f5857ec45d333eedb318473baa102",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858951Z"
+    },
+    {
+      "ip": "34.162.63.153",
+      "port": 8443,
+      "product": null,
+      "tags": [
+        "cloud"
+      ],
+      "org": "Google LLC",
+      "asn": "AS396982",
+      "isp": "Google LLC",
+      "country": "US",
+      "city": "Columbus",
+      "last_seen": "2026-11-27T20:22:24.259290",
+      "hostnames": [
+        "jenzabarcloud.com",
+        "153.63.162.34.bc.googleusercontent.com"
+      ],
+      "domains": [
+        "jenzabarcloud.com",
+        "googleusercontent.com"
+      ],
+      "ssl_cn": "CloudFlare Origin Certificate",
+      "ssl_issuer": "CloudFlare, Inc.",
+      "ssl_fingerprint": "d40b0bf702e939519289072e671463b398bd99a7d2579d1be96139da67a0889a",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": "Payara Server - Server Running",
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858953Z"
+    },
+    {
+      "ip": "84.252.8.28",
+      "port": 50999,
+      "product": null,
+      "tags": [
+        "self-signed"
+      ],
+      "org": "A1 Bulgaria EAD",
+      "asn": "AS13124",
+      "isp": "A1 Bulgaria EAD",
+      "country": "BG",
+      "city": "Petrich",
+      "last_seen": "2026-11-27T20:21:53.660942",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "LSI",
+      "ssl_issuer": "LSI",
+      "ssl_fingerprint": "1ebc2fae8b8a5a0a3b427a058b8fd3f791de2afe48b2ed130f00da755afb1cca",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": "Windows 7 or 8",
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858955Z"
+    },
+    {
+      "ip": "3.132.222.161",
+      "port": 9095,
+      "product": null,
+      "tags": [
+        "cloud"
+      ],
+      "org": "Amazon Technologies Inc.",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "US",
+      "city": "Columbus",
+      "last_seen": "2026-11-27T20:20:23.821528",
+      "hostnames": [
+        "dev-nlb-us-east-2-26738c2250025227.elb.us-east-2.amazonaws.com",
+        "ec2-3-132-222-161.us-east-2.compute.amazonaws.com"
+      ],
+      "domains": [
+        "amazonaws.com"
+      ],
+      "ssl_cn": "app-kafka-kafka",
+      "ssl_issuer": "io.strimzi",
+      "ssl_fingerprint": "335380e18f7824e0993fb4b3af2a9e2cdbc50a36acaceb6692b6a0294e979a8d",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858960Z"
+    },
+    {
+      "ip": "54.36.177.57",
+      "port": 993,
+      "product": null,
+      "tags": [],
+      "org": "OVH SAS",
+      "asn": "AS16276",
+      "isp": "OVH SAS",
+      "country": "FR",
+      "city": "Dunkerque",
+      "last_seen": "2026-11-27T20:20:12.560856",
+      "hostnames": [
+        "powermail.fr",
+        "c.babylone.powermail.fr"
+      ],
+      "domains": [
+        "powermail.fr"
+      ],
+      "ssl_cn": "*.powermail.fr",
+      "ssl_issuer": "Sectigo Limited",
+      "ssl_fingerprint": "028d03ddf144ab068ada969dabb0977b2a85d82c4f94cb118ad791e8fec55d2f",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858962Z"
+    },
+    {
+      "ip": "211.46.81.121",
+      "port": 465,
+      "product": null,
+      "tags": [],
+      "org": "Korea Telecom",
+      "asn": "AS55615",
+      "isp": "DOUZONEBIZON",
+      "country": "KR",
+      "city": "Incheon",
+      "last_seen": "2026-11-27T20:19:35.509981",
+      "hostnames": [
+        "skgas.kr"
+      ],
+      "domains": [
+        "skgas.kr"
+      ],
+      "ssl_cn": "*.skgas.kr",
+      "ssl_issuer": "Sectigo Limited",
+      "ssl_fingerprint": "20f42b9462de0a6e5c05c1a80e90184b83f02be20bbda7af560f79e772c4c24f",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858964Z"
+    },
+    {
+      "ip": "211.46.114.79",
+      "port": 993,
+      "product": null,
+      "tags": [],
+      "org": "Korea Telecom",
+      "asn": "AS55615",
+      "isp": "DOUZONEBIZON",
+      "country": "KR",
+      "city": "Incheon",
+      "last_seen": "2026-11-27T20:19:00.830149",
+      "hostnames": [
+        "amaranth10.com"
+      ],
+      "domains": [
+        "amaranth10.com"
+      ],
+      "ssl_cn": "*.amaranth10.com",
+      "ssl_issuer": "Sectigo Limited",
+      "ssl_fingerprint": "ff8942d5784a7c9cc90382d1f7bbdd0b4177212058ca0f70cf63e726fd1cd251",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858966Z"
+    },
+    {
+      "ip": "192.82.99.178",
+      "port": 993,
+      "product": null,
+      "tags": [],
+      "org": "Spencer Municipal Utilities",
+      "asn": "AS396878",
+      "isp": "Spencer Municipal Utilities",
+      "country": "US",
+      "city": "Spencer",
+      "last_seen": "2026-11-27T20:18:52.332074",
+      "hostnames": [
+        "178.gcstech.net",
+        "esecure.statebankschaller.com"
+      ],
+      "domains": [
+        "gcstech.net",
+        "statebankschaller.com"
+      ],
+      "ssl_cn": "esecure.statebankschaller.com",
+      "ssl_issuer": "Let's Encrypt",
+      "ssl_fingerprint": "c926580cf1e61e8880e0cacc4434790dd8be70dc9e46980c0d68fdb27c9ae2d9",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858968Z"
+    },
+    {
+      "ip": "35.202.146.64",
+      "port": 8899,
+      "product": null,
+      "tags": [
+        "cloud"
+      ],
+      "org": "Google LLC",
+      "asn": "AS396982",
+      "isp": "Google LLC",
+      "country": "US",
+      "city": "Council Bluffs",
+      "last_seen": "2026-11-27T20:18:50.359957",
+      "hostnames": [
+        "64.146.202.35.bc.googleusercontent.com"
+      ],
+      "domains": [
+        "googleusercontent.com"
+      ],
+      "ssl_cn": "ngsc",
+      "ssl_issuer": null,
+      "ssl_fingerprint": "713aa131731b109c663265fb52c945eff7445c01f49da9edbf6bef180d85b193",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858969Z"
+    },
+    {
+      "ip": "210.181.92.133",
+      "port": 465,
+      "product": null,
+      "tags": [],
+      "org": "SK Broadband Co Ltd",
+      "asn": "AS55615",
+      "isp": "DOUZONEBIZON",
+      "country": "KR",
+      "city": "W\u014fnju",
+      "last_seen": "2026-11-27T20:18:22.858295",
+      "hostnames": [
+        "wblock.dongjintex.com",
+        "intra.dongjintex.com",
+        "mail.kyungjintex.com",
+        "wblock.kyungjintex.com",
+        "mail.dongjintex.com"
+      ],
+      "domains": [
+        "dongjintex.com",
+        "kyungjintex.com"
+      ],
+      "ssl_cn": "intra.dongjintex.com",
+      "ssl_issuer": "Sectigo Limited",
+      "ssl_fingerprint": "0f09d39aa36904d3e24608ff7831855973507acdc495a8f4ce4eb657c0355346",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858971Z"
+    },
+    {
+      "ip": "149.86.232.161",
+      "port": 443,
+      "product": null,
+      "tags": [],
+      "org": "Cogent Communications, LLC",
+      "asn": "AS212087",
+      "isp": "JOTELULU PLENIT TECHNOLOGY, S.L.",
+      "country": "US",
+      "city": "Washington",
+      "last_seen": "2026-11-27T20:17:58.909891",
+      "hostnames": [
+        "161.232.86.149.in-addr.arpa",
+        "cloud.asensioyasociados.com"
+      ],
+      "domains": [
+        "149.in-addr.arpa",
+        "asensioyasociados.com"
+      ],
+      "ssl_cn": "cloud.asensioyasociados.com",
+      "ssl_issuer": "Let's Encrypt",
+      "ssl_fingerprint": "ec7963290c48b86b9031753372bec9253516b6f65919a4f5a130441918281ca1",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": "Acceso Web",
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858973Z"
+    },
+    {
+      "ip": "23.88.75.45",
+      "port": 8443,
+      "product": "Apache Tomcat/Coyote JSP engine",
+      "tags": [
+        "self-signed"
+      ],
+      "org": "Hetzner Online GmbH",
+      "asn": "AS24940",
+      "isp": "Hetzner Online GmbH",
+      "country": "DE",
+      "city": "Falkenstein",
+      "last_seen": "2026-11-27T20:17:31.116988",
+      "hostnames": [
+        "static.45.75.88.23.clients.your-server.de"
+      ],
+      "domains": [
+        "your-server.de"
+      ],
+      "ssl_cn": "Unknown",
+      "ssl_issuer": "Unknown",
+      "ssl_fingerprint": "8bb17c381bbae304c9cb3e9bf1b66100d8fe4bc988438b06fa7c3d1384ec7f35",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": "Apache-Coyote/1.1",
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858977Z"
+    },
+    {
+      "ip": "194.14.251.237",
+      "port": 8888,
+      "product": null,
+      "tags": [],
+      "org": "Flygprestanda AB",
+      "asn": "AS12552",
+      "isp": "GlobalConnect-AS12552 GlobalConnect AB",
+      "country": "SE",
+      "city": "Malm\u00f6",
+      "last_seen": "2026-11-27T20:17:30.431517",
+      "hostnames": [
+        "flygp.se"
+      ],
+      "domains": [
+        "flygp.se"
+      ],
+      "ssl_cn": "*.flygp.se",
+      "ssl_issuer": "DigiCert Inc",
+      "ssl_fingerprint": "04283444bf981285922dba228e9a06259e74ee245855b8ec0fce35568802bbc5",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": "Status page",
+      "http_server": "Restlet-Framework/2.4.4",
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858979Z"
+    },
+    {
+      "ip": "20.159.77.55",
+      "port": 9092,
+      "product": null,
+      "tags": [
+        "cloud"
+      ],
+      "org": "Microsoft Corporation",
+      "asn": "AS8070",
+      "isp": "Microsoft Corporation",
+      "country": "US",
+      "city": "San Antonio",
+      "last_seen": "2026-11-27T20:17:22.329255",
+      "hostnames": [
+        "ic3-media-waimeabay.waimeabay-gcch.azclient.ms"
+      ],
+      "domains": [
+        "azclient.ms"
+      ],
+      "ssl_cn": "ic3-media-waimeabay.waimeabay-gcch.azclient.ms",
+      "ssl_issuer": null,
+      "ssl_fingerprint": "e71fd31d8d452d994449d964de7feb57d1d6c5c9c50e69b80fe3ca5cf14ab7b0",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858982Z"
+    },
+    {
+      "ip": "158.23.59.17",
+      "port": 443,
+      "product": null,
+      "tags": [
+        "cloud"
+      ],
+      "org": "Microsoft Singapore Pte. Ltd.",
+      "asn": "AS8075",
+      "isp": "Microsoft Corporation",
+      "country": "MX",
+      "city": "Santiago de Quer\u00e9taro",
+      "last_seen": "2026-11-27T20:16:45.034932",
+      "hostnames": [
+        "sisqualwfm.cloud"
+      ],
+      "domains": [
+        "sisqualwfm.cloud"
+      ],
+      "ssl_cn": "*.sisqualwfm.cloud",
+      "ssl_issuer": "GlobalSign nv-sa",
+      "ssl_fingerprint": "3ea4cac9758ed7b3f3bc876aa61efbaf9dea9b70919d663ca11ef08e3038f6dd",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": "Web Access",
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858984Z"
+    },
+    {
+      "ip": "64.111.26.55",
+      "port": 465,
+      "product": null,
+      "tags": [],
+      "org": "Data102",
+      "asn": "AS33302",
+      "isp": "Data102",
+      "country": "US",
+      "city": "Colorado Springs",
+      "last_seen": "2026-11-27T20:16:13.775318",
+      "hostnames": [
+        "spamfirewall.bzybhosting.com",
+        "bzybhosting.com"
+      ],
+      "domains": [
+        "bzybhosting.com"
+      ],
+      "ssl_cn": "*.bzybhosting.com",
+      "ssl_issuer": "Sectigo Limited",
+      "ssl_fingerprint": "53f685f55fd530bdbf2906c60e868a9c20f321b4b1aafa8cbcad59598b7083a7",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858985Z"
+    },
+    {
+      "ip": "34.135.42.186",
+      "port": 8443,
+      "product": null,
+      "tags": [
+        "cloud"
+      ],
+      "org": "Google LLC",
+      "asn": "AS396982",
+      "isp": "Google LLC",
+      "country": "US",
+      "city": "Council Bluffs",
+      "last_seen": "2026-11-27T20:16:10.692886",
+      "hostnames": [
+        "appunimed.com",
+        "186.42.135.34.bc.googleusercontent.com"
+      ],
+      "domains": [
+        "appunimed.com",
+        "googleusercontent.com"
+      ],
+      "ssl_cn": "CloudFlare Origin Certificate",
+      "ssl_issuer": "CloudFlare, Inc.",
+      "ssl_fingerprint": "99b4334b30940021658ab29e9c896d59e075de62f213e5757711d2e72da5e08e",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858987Z"
+    },
+    {
+      "ip": "213.158.116.246",
+      "port": 443,
+      "product": null,
+      "tags": [],
+      "org": "TNG Stadtnetz GmbH",
+      "asn": "AS13101",
+      "isp": "TNG Stadtnetz GmbH",
+      "country": "DE",
+      "city": "Kiel",
+      "last_seen": "2026-11-27T20:16:08.079432",
+      "hostnames": [
+        "businesscenter.sh"
+      ],
+      "domains": [
+        "businesscenter.sh"
+      ],
+      "ssl_cn": "businesscenter.sh",
+      "ssl_issuer": "Let's Encrypt",
+      "ssl_fingerprint": "33a5c58c6d02884abf4e437d262ca52b4410a98a0db1f0b6b3d5b43fc03b44c8",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": "Web Zugang",
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858989Z"
+    },
+    {
+      "ip": "119.45.198.250",
+      "port": 55555,
+      "product": null,
+      "tags": [],
+      "org": "Tencent cloud computing (Beijing) Co., Ltd.",
+      "asn": "AS45090",
+      "isp": "Shenzhen Tencent Computer Systems Company Limited",
+      "country": "CN",
+      "city": "Nanjing",
+      "last_seen": "2026-11-27T20:16:03.272146",
+      "hostnames": [
+        "fuckbabe.xyz"
+      ],
+      "domains": [
+        "fuckbabe.xyz"
+      ],
+      "ssl_cn": "CloudFlare Origin Certificate",
+      "ssl_issuer": "CloudFlare, Inc.",
+      "ssl_fingerprint": "d430864a39c6b17045d4be1385b14926fc03488213f8ddbcec2441edfd6e9b7d",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858991Z"
+    },
+    {
+      "ip": "217.19.230.182",
+      "port": 443,
+      "product": null,
+      "tags": [],
+      "org": "COMBELL Network",
+      "asn": "AS34762",
+      "isp": "Combell NV",
+      "country": "BE",
+      "city": "Antwerpen",
+      "last_seen": "2026-11-27T20:15:13.844848",
+      "hostnames": [
+        "test.go-saas.com",
+        "viro.go-saas.com",
+        "api.go-saas.com",
+        "go-saas.com",
+        "ntp.combell.com"
+      ],
+      "domains": [
+        "go-saas.com",
+        "combell.com"
+      ],
+      "ssl_cn": "go-saas.com",
+      "ssl_issuer": "Sectigo Limited",
+      "ssl_fingerprint": "1c12be5bda68a551a72e2d3fc83a8d63beba161fecc80ff025e863b046877cf2",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": "Web Access",
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858993Z"
+    },
+    {
+      "ip": "213.147.119.26",
+      "port": 465,
+      "product": null,
+      "tags": [],
+      "org": "Dokument_IT-HR",
+      "asn": "AS35549",
+      "isp": "A1 Hrvatska d.o.o.",
+      "country": "HR",
+      "city": "Zagreb",
+      "last_seen": "2026-11-27T20:15:04.825156",
+      "hostnames": [
+        "mail.dokumentit.hr",
+        "dokumentit.hr",
+        "exchange.dokumentit.hr"
+      ],
+      "domains": [
+        "dokumentit.hr"
+      ],
+      "ssl_cn": "*.dokumentit.hr",
+      "ssl_issuer": "Sectigo Limited",
+      "ssl_fingerprint": "982799f73fdf77198e4cf86638455cf5a0cf2e9d3a08f8288b345d1914fb7c28",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": "Windows 7 or 8",
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858994Z"
+    },
+    {
+      "ip": "162.253.131.66",
+      "port": 8060,
+      "product": null,
+      "tags": [
+        "self-signed"
+      ],
+      "org": "Amanah Tech Inc.",
+      "asn": "AS32489",
+      "isp": "Amanah Tech Inc.",
+      "country": "CA",
+      "city": "Toronto",
+      "last_seen": "2026-11-27T20:14:59.084841",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "r211212:8060",
+      "ssl_issuer": "Inductive Automation",
+      "ssl_fingerprint": "8dea46121a52b62a589fcf06b826b7be9af41fba32600fbd46bc6c3fcedd5cb8",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858996Z"
+    },
+    {
+      "ip": "80.83.209.67",
+      "port": 8443,
+      "product": "Jetty",
+      "tags": [],
+      "org": "Telavox AB",
+      "asn": "AS44123",
+      "isp": "Telavox AB",
+      "country": "SE",
+      "city": "Stockholm",
+      "last_seen": "2026-11-27T20:14:56.345467",
+      "hostnames": [
+        "top26.telavox.se"
+      ],
+      "domains": [
+        "telavox.se"
+      ],
+      "ssl_cn": "top26.telavox.se",
+      "ssl_issuer": "Let's Encrypt",
+      "ssl_fingerprint": "7a86208653c6eba8133259b0ede8a61777feeb5cb3c891d75e4ce54bfc2227e0",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": "Error 400 Invalid SNI",
+      "http_server": "Jetty(12.0.40)",
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858998Z"
+    },
+    {
+      "ip": "161.97.185.35",
+      "port": 993,
+      "product": null,
+      "tags": [],
+      "org": "Contabo GmbH",
+      "asn": "AS51167",
+      "isp": "Contabo GmbH",
+      "country": "DE",
+      "city": "Frankfurt am Main",
+      "last_seen": "2026-11-27T20:14:47.880575",
+      "hostnames": [
+        "mail.olejarz.pl"
+      ],
+      "domains": [
+        "olejarz.pl"
+      ],
+      "ssl_cn": "mail.olejarz.pl",
+      "ssl_issuer": "Let's Encrypt",
+      "ssl_fingerprint": "4a5795a95bb7c6a784ffdf03e2cfdb98e7b15fd38ca1194b5daa8816c378ef16",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.858999Z"
+    },
+    {
+      "ip": "158.180.49.160",
+      "port": 9095,
+      "product": null,
+      "tags": [
+        "cloud"
+      ],
+      "org": "Oracle Svenska AB",
+      "asn": "AS31898",
+      "isp": "Oracle Corporation",
+      "country": "DE",
+      "city": "Frankfurt am Main",
+      "last_seen": "2026-11-27T20:14:45.521959",
+      "hostnames": [
+        "kafka-broker-rs-101.prod.cyberbyte.tech",
+        "kafka-broker-rs-100.prod.cyberbyte.tech",
+        "kafka-rudderstack.prod.cyberbyte.tech"
+      ],
+      "domains": [
+        "cyberbyte.tech"
+      ],
+      "ssl_cn": "kafka-rudderstack.prod.cyberbyte.tech",
+      "ssl_issuer": "Let's Encrypt",
+      "ssl_fingerprint": "00969e30b0ecab126eeea668d737ad18554b0c893ba05877af609f230dcb6397",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859001Z"
+    },
+    {
+      "ip": "45.64.85.182",
+      "port": 8443,
+      "product": null,
+      "tags": [
+        "self-signed"
+      ],
+      "org": "Intech Enterprises",
+      "asn": "AS58678",
+      "isp": "Intech Online Private Limited",
+      "country": "IN",
+      "city": "Th\u0101ne",
+      "last_seen": "2026-11-27T20:14:29.407980",
+      "hostnames": [
+        "mail.kirtigroup.com"
+      ],
+      "domains": [
+        "kirtigroup.com"
+      ],
+      "ssl_cn": "tst",
+      "ssl_issuer": "common",
+      "ssl_fingerprint": "2148058790380f118228e1918a4b4e1fad6ee3f204386832ce810cfcde27efd7",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": "Web Access",
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859003Z"
+    },
+    {
+      "ip": "52.126.41.96",
+      "port": 9092,
+      "product": null,
+      "tags": [
+        "cloud"
+      ],
+      "org": "Microsoft Corporation",
+      "asn": "AS8070",
+      "isp": "Microsoft Corporation",
+      "country": "US",
+      "city": "Phoenix",
+      "last_seen": "2026-11-27T20:14:27.039331",
+      "hostnames": [
+        "ic3-media-waimeabay.waimeabay-gcch.azclient.ms"
+      ],
+      "domains": [
+        "azclient.ms"
+      ],
+      "ssl_cn": "ic3-media-waimeabay.waimeabay-gcch.azclient.ms",
+      "ssl_issuer": null,
+      "ssl_fingerprint": "1207146d97dff670433ce2ea7c8485f9e314dcdeae4f7287cb354ca2ec558b6c",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859004Z"
+    },
+    {
+      "ip": "57.128.93.18",
+      "port": 465,
+      "product": null,
+      "tags": [],
+      "org": "OVH SAS",
+      "asn": "AS16276",
+      "isp": "OVH SAS",
+      "country": "FR",
+      "city": "Lille",
+      "last_seen": "2026-11-27T20:14:09.769068",
+      "hostnames": [
+        "powermail.fr",
+        "b.resimailpdl.powermail.fr"
+      ],
+      "domains": [
+        "powermail.fr"
+      ],
+      "ssl_cn": "*.powermail.fr",
+      "ssl_issuer": "Sectigo Limited",
+      "ssl_fingerprint": "028d03ddf144ab068ada969dabb0977b2a85d82c4f94cb118ad791e8fec55d2f",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859006Z"
+    },
+    {
+      "ip": "45.131.114.190",
+      "port": 465,
+      "product": null,
+      "tags": [],
+      "org": "SERVERNET INTERNET LIMITED",
+      "asn": "AS60439",
+      "isp": "SERVERNET INTERNET LIMITED",
+      "country": "GB",
+      "city": "Maidenhead",
+      "last_seen": "2026-11-27T20:12:39.763736",
+      "hostnames": [
+        "mail.chainlinkhosting.com"
+      ],
+      "domains": [
+        "chainlinkhosting.com"
+      ],
+      "ssl_cn": "mail.chainlinkhosting.com",
+      "ssl_issuer": "Let's Encrypt",
+      "ssl_fingerprint": "316e11ffb1e80bb9ae14681eac130295ba5f06a966dff8d616ccc999e1bc393a",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859010Z"
+    },
+    {
+      "ip": "3.143.96.203",
+      "port": 465,
+      "product": null,
+      "tags": [
+        "cloud"
+      ],
+      "org": "Amazon Technologies Inc.",
+      "asn": "AS16509",
+      "isp": "Amazon.com, Inc.",
+      "country": "US",
+      "city": "Columbus",
+      "last_seen": "2026-11-27T20:12:35.563054",
+      "hostnames": [
+        "net-spi.com",
+        "ec2-3-143-96-203.us-east-2.compute.amazonaws.com"
+      ],
+      "domains": [
+        "net-spi.com",
+        "amazonaws.com"
+      ],
+      "ssl_cn": "*.net-spi.com",
+      "ssl_issuer": "DigiCert Inc",
+      "ssl_fingerprint": "3786455a10c1f708190aa95660e88fb932b7716dc631ef2e860a2b1562c4feb7",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859012Z"
+    },
+    {
+      "ip": "85.25.213.112",
+      "port": 8686,
+      "product": null,
+      "tags": [
+        "self-signed"
+      ],
+      "org": "velia.net Internetdienste GmbH",
+      "asn": "AS29066",
+      "isp": "velia.net Internetdienste GmbH",
+      "country": "FR",
+      "city": "Strasbourg",
+      "last_seen": "2026-11-27T20:12:10.965537",
+      "hostnames": [
+        "malta1451.startdedicated.de"
+      ],
+      "domains": [
+        "startdedicated.de"
+      ],
+      "ssl_cn": "localhost",
+      "ssl_issuer": "Eclipse.org Foundation Inc",
+      "ssl_fingerprint": "c086f799fdf332bfa8ea404be58f22075cc64d686b339492b5ec8075ae22759f",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859013Z"
+    },
+    {
+      "ip": "72.146.233.246",
+      "port": 8443,
+      "product": null,
+      "tags": [
+        "cloud"
+      ],
+      "org": "Microsoft Corporation",
+      "asn": "AS8075",
+      "isp": "Microsoft Corporation",
+      "country": "IT",
+      "city": "Milan",
+      "last_seen": "2026-11-27T20:12:06.493075",
+      "hostnames": [
+        "sisqualwfm.cloud"
+      ],
+      "domains": [
+        "sisqualwfm.cloud"
+      ],
+      "ssl_cn": "*.sisqualwfm.cloud",
+      "ssl_issuer": "GlobalSign nv-sa",
+      "ssl_fingerprint": "3ea4cac9758ed7b3f3bc876aa61efbaf9dea9b70919d663ca11ef08e3038f6dd",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": "Web Access",
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859015Z"
+    },
+    {
+      "ip": "44.206.215.180",
+      "port": 443,
+      "product": null,
+      "tags": [
+        "cloud"
+      ],
+      "org": "Amazon Data Services Northern Virginia",
+      "asn": "AS14618",
+      "isp": "Amazon.com, Inc.",
+      "country": "US",
+      "city": "Ashburn",
+      "last_seen": "2026-11-27T20:10:50.074139",
+      "hostnames": [
+        "ec2-44-206-215-180.compute-1.amazonaws.com",
+        "collab.threatunit.net"
+      ],
+      "domains": [
+        "amazonaws.com",
+        "threatunit.net"
+      ],
+      "ssl_cn": "collab.threatunit.net",
+      "ssl_issuer": "Let's Encrypt",
+      "ssl_fingerprint": "544dd7b3dd8bb14d3ccdadb024ee43efea5292c4a90454236c3bd257e1a2d82b",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": "Burp Collaborator https://burpcollaborator.net/",
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859017Z"
+    },
+    {
+      "ip": "34.232.175.5",
+      "port": 443,
+      "product": null,
+      "tags": [
+        "cloud"
+      ],
+      "org": "Amazon Technologies Inc.",
+      "asn": "AS14618",
+      "isp": "Amazon.com, Inc.",
+      "country": "US",
+      "city": "Ashburn",
+      "last_seen": "2026-11-27T20:10:18.896709",
+      "hostnames": [
+        "ec2-34-232-175-5.compute-1.amazonaws.com",
+        "mq-trn-nh-merrimack-doc.centralsquarecloud.com"
+      ],
+      "domains": [
+        "amazonaws.com",
+        "centralsquarecloud.com"
+      ],
+      "ssl_cn": "mq-trn-nh-merrimack-doc.centralsquarecloud.com",
+      "ssl_issuer": "Let's Encrypt",
+      "ssl_fingerprint": "9a4b45f9c181f74b780591767c3a5aa87bdb9da481108e25e218e468a40dfcbf",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859018Z"
+    },
+    {
+      "ip": "52.232.194.34",
+      "port": 443,
+      "product": null,
+      "tags": [
+        "cloud",
+        "self-signed"
+      ],
+      "org": "Microsoft Corporation",
+      "asn": "AS8075",
+      "isp": "Microsoft Corporation",
+      "country": "US",
+      "city": "Boydton",
+      "last_seen": "2026-11-27T20:10:00.715973",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "eG Innovations Customer Service",
+      "ssl_issuer": "eG Innovations",
+      "ssl_fingerprint": "69efd207a77742cc84735cc7541ae58b77ef9275b1532ab1a4c003f5c1def728",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859020Z"
+    },
+    {
+      "ip": "37.247.74.42",
+      "port": 8443,
+      "product": null,
+      "tags": [],
+      "org": "SUTEC GmbH",
+      "asn": "AS21413",
+      "isp": "Envia Tel GmbH",
+      "country": "DE",
+      "city": "Zwickau",
+      "last_seen": "2026-11-27T20:09:44.902669",
+      "hostnames": [
+        "sutec.eu"
+      ],
+      "domains": [
+        "sutec.eu"
+      ],
+      "ssl_cn": "*.sutec.eu",
+      "ssl_issuer": "GlobalSign nv-sa",
+      "ssl_fingerprint": "df2f27b270fdb51f88c0eb4f716088efb77f2be4944dc948d051951b65a24013",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": "AIDA Virtuelles Personalb\u00fcro\u00ae",
+      "http_server": "EWAS",
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859022Z"
+    },
+    {
+      "ip": "80.83.209.36",
+      "port": 8443,
+      "product": "Jetty",
+      "tags": [],
+      "org": "Telavox AB",
+      "asn": "AS44123",
+      "isp": "Telavox AB",
+      "country": "SE",
+      "city": "Stockholm",
+      "last_seen": "2026-11-27T20:09:26.842300",
+      "hostnames": [
+        "top18.telavox.se"
+      ],
+      "domains": [
+        "telavox.se"
+      ],
+      "ssl_cn": "top18.telavox.se",
+      "ssl_issuer": "Let's Encrypt",
+      "ssl_fingerprint": "df6474dd108eda409b1489bb9b0ff774c6eabb0516f7f2d3d6c8c809afb8709a",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": "Error 400 Invalid SNI",
+      "http_server": "Jetty(12.0.40)",
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859024Z"
+    },
+    {
+      "ip": "51.158.36.248",
+      "port": 465,
+      "product": null,
+      "tags": [],
+      "org": "Scaleway",
+      "asn": "AS12876",
+      "isp": "Scaleway SAS",
+      "country": "FR",
+      "city": "Paris",
+      "last_seen": "2026-11-27T20:09:17.448256",
+      "hostnames": [
+        "powermail.fr",
+        "a.gemini.powermail.fr"
+      ],
+      "domains": [
+        "powermail.fr"
+      ],
+      "ssl_cn": "*.powermail.fr",
+      "ssl_issuer": "Sectigo Limited",
+      "ssl_fingerprint": "028d03ddf144ab068ada969dabb0977b2a85d82c4f94cb118ad791e8fec55d2f",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859026Z"
+    },
+    {
+      "ip": "51.81.208.107",
+      "port": 443,
+      "product": null,
+      "tags": [],
+      "org": "OVH US LLC",
+      "asn": "AS16276",
+      "isp": "OVH SAS",
+      "country": "US",
+      "city": "Portland",
+      "last_seen": "2026-11-27T20:09:15.797133",
+      "hostnames": [
+        "tradoverse.com",
+        "ns1010524.ip-51-81-208.us"
+      ],
+      "domains": [
+        "tradoverse.com",
+        "ip-51-81-208.us"
+      ],
+      "ssl_cn": "*.tradoverse.com",
+      "ssl_issuer": "Sectigo Limited",
+      "ssl_fingerprint": "ca98f6091c1747a6fea4a47f8af62184bf27a8b8ea791753e5b208b0d08eb541",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859027Z"
+    },
+    {
+      "ip": "169.62.22.27",
+      "port": 8443,
+      "product": null,
+      "tags": [
+        "self-signed"
+      ],
+      "org": "International Business Machines Corporation",
+      "asn": "AS36351",
+      "isp": "IBM Cloud",
+      "country": "US",
+      "city": "Wardensville",
+      "last_seen": "2026-11-27T20:08:55.621168",
+      "hostnames": [
+        "1b.16.3ea9.ip4.static.sl-reverse.com",
+        "guard.yourcompany.com"
+      ],
+      "domains": [
+        "sl-reverse.com",
+        "yourcompany.com"
+      ],
+      "ssl_cn": "guard.yourcompany.com",
+      "ssl_issuer": "IBM",
+      "ssl_fingerprint": "ffb7fc86ea224c2c423bc151c3ead61d1ee9aa0265b8dda4de344dc64fb18ff1",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": "IBM Guardium (guard)",
+      "http_server": "5b67b808-1511-4dd2-a2ba-b93c755a5190",
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859029Z"
+    },
+    {
+      "ip": "94.136.112.53",
+      "port": 443,
+      "product": null,
+      "tags": [],
+      "org": "Greentube GmbH",
+      "asn": "AS60368",
+      "isp": "Greentube GmbH",
+      "country": "AT",
+      "city": "Vienna",
+      "last_seen": "2026-11-27T20:08:52.406041",
+      "hostnames": [
+        "gtat-gs3.greentube.com",
+        "greentube.com"
+      ],
+      "domains": [
+        "greentube.com"
+      ],
+      "ssl_cn": "*.greentube.com",
+      "ssl_issuer": "DigiCert Inc",
+      "ssl_fingerprint": "f25df10959fcababdb5f5c13c20388f449e40143c8e7226b1e57f7bd6c96c2ed",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859030Z"
+    },
+    {
+      "ip": "78.47.106.79",
+      "port": 8443,
+      "product": null,
+      "tags": [
+        "self-signed"
+      ],
+      "org": "Hetzner Online GmbH",
+      "asn": "AS24940",
+      "isp": "Hetzner Online GmbH",
+      "country": "DE",
+      "city": "Falkenstein",
+      "last_seen": "2026-11-27T20:07:57.841181",
+      "hostnames": [
+        "static.79.106.47.78.clients.your-server.de"
+      ],
+      "domains": [
+        "your-server.de"
+      ],
+      "ssl_cn": "WCS4",
+      "ssl_issuer": "WCS4",
+      "ssl_fingerprint": "1e0f840c3414f3ea8fc74f155480a9a51a9d5eca54f0027deb0c4178fa08acc5",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859033Z"
+    },
+    {
+      "ip": "5.22.223.72",
+      "port": 8443,
+      "product": null,
+      "tags": [],
+      "org": "UpCloud Ltd",
+      "asn": "AS202053",
+      "isp": "UpCloud Ltd",
+      "country": "PL",
+      "city": "Warsaw",
+      "last_seen": "2026-11-27T20:07:04.119246",
+      "hostnames": [
+        "5-22-223-72.pl-waw1.upcloud.host",
+        "sisqualwfm.cloud"
+      ],
+      "domains": [
+        "upcloud.host",
+        "sisqualwfm.cloud"
+      ],
+      "ssl_cn": "*.sisqualwfm.cloud",
+      "ssl_issuer": "GlobalSign nv-sa",
+      "ssl_fingerprint": "3ea4cac9758ed7b3f3bc876aa61efbaf9dea9b70919d663ca11ef08e3038f6dd",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": "Web Access",
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859035Z"
+    },
+    {
+      "ip": "104.43.59.120",
+      "port": 4443,
+      "product": null,
+      "tags": [
+        "cloud"
+      ],
+      "org": "Microsoft Corporation",
+      "asn": "AS8075",
+      "isp": "Microsoft Corporation",
+      "country": "SG",
+      "city": "Singapore",
+      "last_seen": "2026-11-27T20:05:58.569431",
+      "hostnames": [
+        "wingoldnext.com"
+      ],
+      "domains": [
+        "wingoldnext.com"
+      ],
+      "ssl_cn": "*.wingoldnext.com",
+      "ssl_issuer": "Sectigo Limited",
+      "ssl_fingerprint": "d64b3867dd46c8bb0fbc0fc57bfa62faf6b70b088c82b10743a6e1a322d6bfa5",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": "WINGOLD  WEB PORTAL",
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859040Z"
+    },
+    {
+      "ip": "84.41.93.33",
+      "port": 443,
+      "product": null,
+      "tags": [],
+      "org": "Sanmix d.o.o.",
+      "asn": "AS9119",
+      "isp": "SOFTNET d.o.o.",
+      "country": "SI",
+      "city": "Cerknica",
+      "last_seen": "2026-11-27T20:05:53.012106",
+      "hostnames": [
+        "untangle.example.com",
+        "posta.ventes.si"
+      ],
+      "domains": [
+        "example.com",
+        "ventes.si"
+      ],
+      "ssl_cn": "untangle.example.com",
+      "ssl_issuer": "Untangle",
+      "ssl_fingerprint": "9c961542bf7bcefb31c17375ecff10a6dc14e13963065a0aefc68cce6f5796cd",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859043Z"
+    },
+    {
+      "ip": "198.147.193.133",
+      "port": 443,
+      "product": null,
+      "tags": [],
+      "org": "BMC Helix, Inc.",
+      "asn": "AS17391",
+      "isp": "BMC Software, Inc.",
+      "country": "US",
+      "city": "Houston",
+      "last_seen": "2026-11-27T20:04:40.749341",
+      "hostnames": [
+        "ausxdmz-wmpd-02.adprd.helixops.ai",
+        "ws-prod.helixops.ai",
+        "egw.helixops.ai",
+        "ausxdmz-wmpd-01.adprd.helixops.ai"
+      ],
+      "domains": [
+        "helixops.ai"
+      ],
+      "ssl_cn": "ws-prod.helixops.ai",
+      "ssl_issuer": "DigiCert Inc",
+      "ssl_fingerprint": "e3fa730c68afd344d3d9f78a42c8251f194dd52628add61907678eca562e2b6b",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": "Integration Server Administrator",
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859047Z"
+    },
+    {
+      "ip": "34.95.246.18",
+      "port": 8443,
+      "product": "Jenkins",
+      "tags": [
+        "cloud"
+      ],
+      "org": "Google LLC",
+      "asn": "AS396982",
+      "isp": "Google LLC",
+      "country": "BR",
+      "city": "S\u00e3o Paulo",
+      "last_seen": "2026-11-27T20:03:40.665975",
+      "hostnames": [
+        "18.246.95.34.bc.googleusercontent.com"
+      ],
+      "domains": [
+        "googleusercontent.com"
+      ],
+      "ssl_cn": null,
+      "ssl_issuer": "Default Company Ltd",
+      "ssl_fingerprint": "f8ea268750001d685ef40306a9ba124dcf4d6557e2a69e74f933e46897ff2166",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": "Jetty(10.0.20)",
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859048Z"
+    },
+    {
+      "ip": "34.89.133.95",
+      "port": 8443,
+      "product": "Jetty",
+      "tags": [
+        "cloud"
+      ],
+      "org": "Google LLC",
+      "asn": "AS396982",
+      "isp": "Google LLC",
+      "country": "DE",
+      "city": "Frankfurt am Main",
+      "last_seen": "2026-11-27T20:03:21.830205",
+      "hostnames": [
+        "pvt-pulsar.gcp-europe-west3.streaming.datastax.com",
+        "pulsar.gcp-europe-west3.streaming.datastax.com",
+        "pvt-pulsar-gcp-europe-west3.private.streaming.datastax.com",
+        "pulsar-gcp-europe-west3.private.streaming.datastax.com",
+        "pulsar-gcp-europe-west3.streaming.datastax.com",
+        "pvt-pulsar-gcp-europe-west3.streaming.datastax.com",
+        "95.133.89.34.bc.googleusercontent.com"
+      ],
+      "domains": [
+        "datastax.com",
+        "googleusercontent.com"
+      ],
+      "ssl_cn": "pulsar-gcp-europe-west3.streaming.datastax.com",
+      "ssl_issuer": "Let's Encrypt",
+      "ssl_fingerprint": "a405fcadbb316d278f59f336f4bfc28c355954de5b903867b5ac25f70358b89a",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": "Error 404 Not Found",
+      "http_server": "Jetty(9.4.58.v20250814)",
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859052Z"
+    },
+    {
+      "ip": "47.178.21.244",
+      "port": 8060,
+      "product": null,
+      "tags": [
+        "self-signed"
+      ],
+      "org": "Verizon Business",
+      "asn": "AS5650",
+      "isp": "Frontier Communications of America, Inc.",
+      "country": "US",
+      "city": "Temecula",
+      "last_seen": "2026-11-27T20:02:25.807507",
+      "hostnames": [
+        "47-178-21-244.4035a70a38b3171dd1560daab8656823.ip.frontiernet.net"
+      ],
+      "domains": [
+        "frontiernet.net"
+      ],
+      "ssl_cn": "DemoGroov-w11:8060",
+      "ssl_issuer": "Inductive Automation",
+      "ssl_fingerprint": "294bae57a4514602aa64e8b4dbcd2ece2469a2561fb22cd26abb47cf38b249cb",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859054Z"
+    },
+    {
+      "ip": "38.242.21.206",
+      "port": 465,
+      "product": null,
+      "tags": [],
+      "org": "Cogent Communications, LLC",
+      "asn": "AS395213",
+      "isp": "Rapid7 Inc",
+      "country": "US",
+      "city": "Boston",
+      "last_seen": "2026-11-27T20:02:15.142642",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "*.collab.rapid7test.com",
+      "ssl_issuer": "Let's Encrypt",
+      "ssl_fingerprint": "954f35be1aab77717a1f3b4a8664c2591cac7bd11e55be0dec6c3c93f2ad2a32",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859055Z"
+    },
+    {
+      "ip": "77.83.63.37",
+      "port": 443,
+      "product": null,
+      "tags": [],
+      "org": "Oman Data Park SAOC",
+      "asn": "AS201684",
+      "isp": "Oman Data Park SAOC",
+      "country": "OM",
+      "city": "Muscat",
+      "last_seen": "2026-11-27T20:01:59.282131",
+      "hostnames": [
+        "emassar.om"
+      ],
+      "domains": [
+        "emassar.om"
+      ],
+      "ssl_cn": "*.emassar.om",
+      "ssl_issuer": "Sectigo Limited",
+      "ssl_fingerprint": "f4a4e794f407228df1adbe0ee150754001efb348d2c32c55a9563e0abb7248f1",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": "Application Error",
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859057Z"
+    },
+    {
+      "ip": "37.98.196.181",
+      "port": 8443,
+      "product": "Apache Tomcat",
+      "tags": [],
+      "org": "ELLINIKA DIKTIA KALODION MEPE",
+      "asn": "AS57794",
+      "isp": "HCN-01 ELLINIKA DIKTIA KALODION MEPE",
+      "country": "GR",
+      "city": "Thessalon\u00edki",
+      "last_seen": "2026-11-27T20:00:45.272773",
+      "hostnames": [
+        "studycloud.gr",
+        "936.static.cpe.hcn.gr"
+      ],
+      "domains": [
+        "studycloud.gr",
+        "hcn.gr"
+      ],
+      "ssl_cn": "*.studycloud.gr",
+      "ssl_issuer": "Sectigo Limited",
+      "ssl_fingerprint": "12bdf124221bb9c73060bb15484543cf6b682946e5337cdba7e9f59ec5dd8278",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": "Apache Tomcat/8.5.100",
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859059Z"
+    },
+    {
+      "ip": "117.72.196.125",
+      "port": 9002,
+      "product": null,
+      "tags": [
+        "self-signed"
+      ],
+      "org": "Beijing Jingdong 360 Degree E-commerce Co., Ltd.",
+      "asn": "AS141679",
+      "isp": "China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch",
+      "country": "CN",
+      "city": "Beijing",
+      "last_seen": "2026-11-27T19:59:19.205802",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "yang",
+      "ssl_issuer": "xinfeng",
+      "ssl_fingerprint": "febf377a9e1a0c4f4762f4c3e314518069428d3987ed792fcf4963b20a3d52db",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859062Z"
+    },
+    {
+      "ip": "84.232.114.4",
+      "port": 443,
+      "product": null,
+      "tags": [],
+      "org": "JOTELULU S.L.U.",
+      "asn": "AS212087",
+      "isp": "JOTELULU PLENIT TECHNOLOGY, S.L.",
+      "country": "ES",
+      "city": "Madrid",
+      "last_seen": "2026-11-27T19:59:14.514890",
+      "hostnames": [
+        "4.114.232.84.jotelulu.com",
+        "idex00apps1.jotelulu.cloud"
+      ],
+      "domains": [
+        "jotelulu.com",
+        "jotelulu.cloud"
+      ],
+      "ssl_cn": "idex00apps1.jotelulu.cloud",
+      "ssl_issuer": "Let's Encrypt",
+      "ssl_fingerprint": "7daa93c63f218605fae13f7ff0d3dc096ad2e8bb76400a1c8492e04ee06215d0",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": "Acceso Web",
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859064Z"
+    },
+    {
+      "ip": "149.86.235.130",
+      "port": 443,
+      "product": null,
+      "tags": [],
+      "org": "Cogent Communications, LLC",
+      "asn": "AS212087",
+      "isp": "JOTELULU PLENIT TECHNOLOGY, S.L.",
+      "country": "US",
+      "city": "Washington",
+      "last_seen": "2026-11-27T19:59:08.757650",
+      "hostnames": [
+        "130.235.86.149.in-addr.arpa",
+        "iney00apps2.jotelulu.cloud"
+      ],
+      "domains": [
+        "149.in-addr.arpa",
+        "jotelulu.cloud"
+      ],
+      "ssl_cn": "iney00apps2.jotelulu.cloud",
+      "ssl_issuer": "Let's Encrypt",
+      "ssl_fingerprint": "245ddfb82f2fda892751630cf1c49bda101502b80a9566d97daffdc79f6e640b",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": "Acceso Web",
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859066Z"
+    },
+    {
+      "ip": "1.244.193.182",
+      "port": 465,
+      "product": null,
+      "tags": [],
+      "org": "SK Broadband Co Ltd",
+      "asn": "AS55615",
+      "isp": "DOUZONEBIZON",
+      "country": "KR",
+      "city": "W\u014fnju",
+      "last_seen": "2026-11-27T19:58:37.314228",
+      "hostnames": [
+        "mail.aiitone.com",
+        "mail.gridinc.com",
+        "mail.butechnology.co.kr",
+        "mail.vrdis.com",
+        "mail.mac-tel.com",
+        "mail.aogrid.com",
+        "studiosamick.com"
+      ],
+      "domains": [
+        "aiitone.com",
+        "gridinc.com",
+        "butechnology.co.kr",
+        "vrdis.com",
+        "mac-tel.com",
+        "aogrid.com",
+        "studiosamick.com"
+      ],
+      "ssl_cn": "*.studiosamick.com",
+      "ssl_issuer": "Sectigo Limited",
+      "ssl_fingerprint": "6be6e903df2e870ee1f89632eef7d40f7f4e0610b1fa8415b0915ae66314fbbb",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859067Z"
+    },
+    {
+      "ip": "34.74.43.215",
+      "port": 8443,
+      "product": "Jetty",
+      "tags": [
+        "cloud"
+      ],
+      "org": "Google LLC",
+      "asn": "AS396982",
+      "isp": "Google LLC",
+      "country": "US",
+      "city": "North Charleston",
+      "last_seen": "2026-11-27T19:58:32.011926",
+      "hostnames": [
+        "pulsar-gcp-useast1.private.staging.streaming.datastax.com",
+        "pvt-pulsar.gcp-useast1.staging.streaming.datastax.com",
+        "pvt-pulsar-gcp-useast1.private.staging.streaming.datastax.com",
+        "pulsar-gcp-useast1.staging.streaming.datastax.com",
+        "pvt-pulsar-gcp-useast1.staging.streaming.datastax.com",
+        "215.43.74.34.bc.googleusercontent.com",
+        "pulsar.gcp-useast1.staging.streaming.datastax.com"
+      ],
+      "domains": [
+        "datastax.com",
+        "googleusercontent.com"
+      ],
+      "ssl_cn": "pulsar-gcp-useast1.staging.streaming.datastax.com",
+      "ssl_issuer": "Let's Encrypt",
+      "ssl_fingerprint": "913329950aebc2df8209111c74fea9b0139fe0aa52e9b148124330d50cff16a1",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": "Error 404 Not Found",
+      "http_server": "Jetty(9.4.58.v20250814)",
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859077Z"
+    },
+    {
+      "ip": "102.34.161.86",
+      "port": 8686,
+      "product": null,
+      "tags": [
+        "self-signed"
+      ],
+      "org": "Research and Education Network for Uganda",
+      "asn": "AS327687",
+      "isp": "Research and Education Network for Uganda - Research and Education Network for Uganda",
+      "country": "UG",
+      "city": "Kampala",
+      "last_seen": "2026-11-27T19:58:25.317652",
+      "hostnames": [],
+      "domains": [],
+      "ssl_cn": "localhost",
+      "ssl_issuer": "Payara Foundation",
+      "ssl_fingerprint": "912dcb55a69f9c0291e48c115294f5b8d53e9e8789d9e708bb513467cf84b824",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859078Z"
+    },
+    {
+      "ip": "38.242.129.63",
+      "port": 8443,
+      "product": "Apache Tomcat",
+      "tags": [],
+      "org": "Cogent Communications, LLC",
+      "asn": "AS51167",
+      "isp": "Contabo GmbH",
+      "country": "DE",
+      "city": "D\u00fcsseldorf",
+      "last_seen": "2026-11-27T19:57:44.580910",
+      "hostnames": [
+        "www.apihisminsa.nextfuture.com.pe",
+        "vmi919852.contaboserver.net"
+      ],
+      "domains": [
+        "nextfuture.com.pe",
+        "contaboserver.net"
+      ],
+      "ssl_cn": "www.apihisminsa.nextfuture.com.pe",
+      "ssl_issuer": "Let's Encrypt",
+      "ssl_fingerprint": "ed98678e3726e10535202a4a3a6c9acf2b1cd90238e9f6f1a27e03783632753c",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": "Apache Tomcat/8.5.58",
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859081Z"
+    },
+    {
+      "ip": "85.239.245.217",
+      "port": 8443,
+      "product": null,
+      "tags": [],
+      "org": "Contabo GmbH",
+      "asn": "AS40021",
+      "isp": "Contabo Inc.",
+      "country": "US",
+      "city": "St. Louis",
+      "last_seen": "2026-11-27T19:57:30.623891",
+      "hostnames": [
+        "vmi2272220.contaboserver.net",
+        "b.bsnu.site"
+      ],
+      "domains": [
+        "contaboserver.net",
+        "bsnu.site"
+      ],
+      "ssl_cn": "b.bsnu.site",
+      "ssl_issuer": "Let's Encrypt",
+      "ssl_fingerprint": "b1e3e3544374e5baa73db888f34dfda02b72e9824c3ba14dd2920bda59510012",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": "Burp Collaborator https://burpcollaborator.net/",
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859083Z"
+    },
+    {
+      "ip": "139.180.131.36",
+      "port": 443,
+      "product": null,
+      "tags": [
+        "cloud",
+        "self-signed"
+      ],
+      "org": "SGP_VULTR_CUST",
+      "asn": "AS20473",
+      "isp": "The Constant Company, LLC",
+      "country": "SG",
+      "city": "Singapore",
+      "last_seen": "2026-11-27T19:57:00.418848",
+      "hostnames": [
+        "139.180.131.36.vultrusercontent.com"
+      ],
+      "domains": [
+        "vultrusercontent.com"
+      ],
+      "ssl_cn": "cn",
+      "ssl_issuer": null,
+      "ssl_fingerprint": "6df5be147d4dbfa7a793a938b93a91d843b350377df8994b32cd531b3bd7e1f2",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": "Welcome to The Apache Software Foundation | Apache Software Foundation",
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859084Z"
+    },
+    {
+      "ip": "175.195.3.196",
+      "port": 465,
+      "product": null,
+      "tags": [],
+      "org": "Korea Telecom",
+      "asn": "AS4766",
+      "isp": "Korea Telecom",
+      "country": "KR",
+      "city": "Suwon",
+      "last_seen": "2026-11-27T19:57:00.260998",
+      "hostnames": [
+        "kkquartz.co.kr"
+      ],
+      "domains": [
+        "kkquartz.co.kr"
+      ],
+      "ssl_cn": "*.kkquartz.co.kr",
+      "ssl_issuer": "Sectigo Limited",
+      "ssl_fingerprint": "04f9e5f5078347fd2500cf71d61a3a440178fceaa47715d6f8eafb631cd07345",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859087Z"
+    },
+    {
+      "ip": "159.89.156.83",
+      "port": 465,
+      "product": null,
+      "tags": [
+        "cloud"
+      ],
+      "org": "DigitalOcean, LLC",
+      "asn": "AS14061",
+      "isp": "DigitalOcean, LLC",
+      "country": "US",
+      "city": "Santa Clara",
+      "last_seen": "2026-11-27T19:57:00.233184",
+      "hostnames": [
+        "x.quack.ovh"
+      ],
+      "domains": [
+        "quack.ovh"
+      ],
+      "ssl_cn": "x.quack.ovh",
+      "ssl_issuer": "Let's Encrypt",
+      "ssl_fingerprint": "dc435e49936641c2d2da0d9a890951bf315fc0395b21e2b16fac8b5e2a36067f",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859088Z"
+    },
+    {
+      "ip": "161.153.245.18",
+      "port": 8139,
+      "product": null,
+      "tags": [
+        "cloud"
+      ],
+      "org": "Oracle Corporation",
+      "asn": "AS31898",
+      "isp": "Oracle Corporation",
+      "country": "US",
+      "city": "Austin",
+      "last_seen": "2026-11-27T19:56:20.361857",
+      "hostnames": [
+        "selhcd.nonprod.hie.ca-toronto-1.health.oraclecloud.com",
+        "ontarioehubcertsync.hiedirectconnect.org",
+        "ontarioehubcert.hiedirectconnect.org"
+      ],
+      "domains": [
+        "oraclecloud.com",
+        "hiedirectconnect.org"
+      ],
+      "ssl_cn": "selhcd.nonprod.hie.ca-toronto-1.health.oraclecloud.com",
+      "ssl_issuer": "DigiCert Inc",
+      "ssl_fingerprint": "f581d18e8b15aa3d029f42387074ef85d02eaa8e52a89b0391e6a10618414249",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859091Z"
+    },
+    {
+      "ip": "38.108.44.233",
+      "port": 443,
+      "product": null,
+      "tags": [],
+      "org": "Cogent Communications, LLC",
+      "asn": "AS174",
+      "isp": "Cogent Communications, LLC",
+      "country": "US",
+      "city": "Tampa",
+      "last_seen": "2026-11-27T19:55:49.514877",
+      "hostnames": [
+        "visualware.com"
+      ],
+      "domains": [
+        "visualware.com"
+      ],
+      "ssl_cn": "*.visualware.com",
+      "ssl_issuer": "GlobalSign nv-sa",
+      "ssl_fingerprint": "667d7db210d4f0f94553e71840e588668a074fe3da05acd0f2cfe2787fd55a22",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": "MyConnection Server",
+      "http_server": "Visualware MyConnection Server Standard Edition 11.4c",
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859093Z"
+    },
+    {
+      "ip": "51.159.106.176",
+      "port": 993,
+      "product": null,
+      "tags": [],
+      "org": "Scaleway",
+      "asn": "AS12876",
+      "isp": "Scaleway SAS",
+      "country": "FR",
+      "city": "Paris",
+      "last_seen": "2026-11-27T19:55:40.707038",
+      "hostnames": [
+        "powermail.fr",
+        "b.laprovidence.powermail.fr"
+      ],
+      "domains": [
+        "powermail.fr"
+      ],
+      "ssl_cn": "*.powermail.fr",
+      "ssl_issuer": "Sectigo Limited",
+      "ssl_fingerprint": "028d03ddf144ab068ada969dabb0977b2a85d82c4f94cb118ad791e8fec55d2f",
+      "jarm": "2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "http_title": null,
+      "http_server": null,
+      "os": null,
+      "query_matched": "ssl.jarm:2ad2ad16d2ad2ad00042d42d00042ddb04deffa1705e2edc44cae1ed24a4da",
+      "collected_at": "2026-11-27T20:42:53.859095Z"
+    }
+  ]
+}
